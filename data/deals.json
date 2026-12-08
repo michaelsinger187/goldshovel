@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:57:31.859Z",
+  "generated_at": "2026-12-08T01:54:45.005Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,15 +9,59 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 73,
-    "total_deals": 73,
+    "scraped_deals": 77,
+    "total_deals": 77,
     "demo_mode": false,
-    "deals_with_coordinates": 73,
-    "runtime_ms": 4597,
+    "deals_with_coordinates": 77,
+    "runtime_ms": 4743,
     "note": "",
     "error_sample": []
   },
   "deals": [
+    {
+      "id": "deal_1542248527",
+      "vc_id": "battery",
+      "vc_name": "Battery Ventures",
+      "company": "AI data startup Datology",
+      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-07T10:23:30.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 100,
+      "confidence": 0.81,
+      "location": {
+        "city": "Boston",
+        "state": "MA",
+        "lat": 42.3601,
+        "lon": -71.0589,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_2063404926",
+      "vc_id": "slow",
+      "vc_name": "Slow Ventures",
+      "company": "Unknown",
+      "title": "Eximius Ventures - India’s pre-seed investment firm - yespress.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iYzJERGdXTUw3ajF3ZVMtQzlma0VhVXU3MXAwNjNWblp2cE1YVkR0cUVkaHZ6VUZpS2s5R190R3NNRFczZW9JVkZXR0c?oc=5",
+      "source_name": "yespress.io",
+      "published_at": "2026-12-06T20:23:58.000Z",
+      "stage": "Pre-Seed",
+      "sector": "Other",
+      "amount_usd_m": null,
+      "confidence": 0.56,
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
     {
       "id": "deal_2120495694",
       "vc_id": "samsung-next",
@@ -63,6 +107,28 @@
       }
     },
     {
+      "id": "deal_1313952450",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
+      "company": "Baseten",
+      "title": "Baseten raises $3 billion in Series G funding at $30 billion valuation - The American Bazaar",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaUkxYXI5cG1VcG1zc3hIVDdwOUJ0Y3BsemxEYXl4TDBMNk1VZm9sdGZNTkphdmdVSnVUa1hTRTJpcWZ5WVo2TlJYVmpGUHBaLXVsZnlWSW5rSmdldlROS0lGYTRKaFhvOW40T3JjODBHM0xNcGZvd3FVdGxvazZ5ak9Bc1VsdVRrVHhnSkFpQ0tkNm5JTURhYWI0bThuRFBmSXZTRVQwNmtWQTh4WEozcFZ6Z0tCS05jTXhCVw?oc=5",
+      "source_name": "The American Bazaar",
+      "published_at": "2026-12-04T18:11:31.000Z",
+      "stage": "Series D+",
+      "sector": "AI & ML",
+      "amount_usd_m": 3000,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_293816313",
       "vc_id": "lightspeed",
       "vc_name": "Lightspeed Venture Partners",
@@ -74,6 +140,28 @@
       "stage": "Series B",
       "sector": "AI & ML",
       "amount_usd_m": 60,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1212155987",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
+      "company": "Baseten",
+      "title": "Baseten Raises $3 Billion Series G Led by Sands Capital and Altimeter Capital: 9 outlets compared - NewsCord",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdWJsbzZROVg1allNbEYwa01MbGNTRUxNU1dXMk5aX1JicGR6YlJWYVNDQy1YVjlubFh3UGp5SWcyc29Lc0tfc0ZOejhOZFQtMHVoZG1od3NfTnh4WGUwZDFBOVFaX1Q2QkJrXzk1YWZYX0ZSVnF3cndfaHkzd0RLUWhPVXVNbTJNb1N6dmZiQVZRMEJjbUJoUWN2eXlBdU1MZWtsZ0JoZGF1YkM4aF9pV3JZa1oxU3d5M3hiNW9vY21qYVFLeGdJMzFId3dLajJUbWRpZzk2eHdkXzhBeXdpREZOaEo?oc=5",
+      "source_name": "NewsCord",
+      "published_at": "2026-12-04T05:23:15.000Z",
+      "stage": "Series D+",
+      "sector": "AI & ML",
+      "amount_usd_m": 3000,
       "confidence": 0.96,
       "location": {
         "city": "Menlo Park",
@@ -129,40 +217,18 @@
       }
     },
     {
-      "id": "deal_891292221",
-      "vc_id": "human-capital",
-      "vc_name": "Human Capital",
+      "id": "deal_2029645456",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
       "company": "Unknown",
-      "title": "Socially Determined nets $11.1 mln Series A - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWNJcGlTdlJ1OUpmUDlxam5RR1VhcFVzRFZjbnA5TzhMaF9BZUN2VjA1RkU1Z2UzUlEtRXZfUmRZTVprWXZPa2FEQXI3XzJ2R0RQY2lZZjlkU3Y5ZkJmY0FfMmVhOTNhcU1tUFBJVmE4VzMxenVfQ0xlU2xrakdUb1ZnWUowNzh3aGw3QVc5bw?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-12-02T22:43:11.000Z",
-      "stage": "Series A",
-      "sector": "Other",
-      "amount_usd_m": 11.1,
-      "confidence": 0.76,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1426112148",
-      "vc_id": "felicis",
-      "vc_name": "Felicis",
-      "company": "TerraFirma",
-      "title": "TerraFirma Raises $290M Series B to Expand Robotic Construction Operations - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhsZ1U0eGNqeHF2VngtWF9GYnhEWGRWRGtaQ2RoQXlNVVVrbzFMeDdhR2tfMVZubzNudm5lSnR3bzdmMm9hejJSRDlEWkRNM0o4VTRhZHppcEFObUx2OVc4cXFoRW5VaGp0aWdSQURFd3dWSzBIb1pHMUhOWERWOFI4cnpWNmNWYjlkWTFGMElyQWxGb3c5VFdqa2p5VWZHbHNpdTk1NFdGN25BaE96Rw?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-02T17:04:04.000Z",
-      "stage": "Series B",
+      "title": "Market Chatter: Nvidia Backs New Funding Round for AI Startup Baseten - Moomoo",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelFwZmlPSzEyOVhBM2hiQTFsVmJqVmVYWkVwcmF5RmwybnNoWnpxT0tIa3R0UFU3U0FaWmtCX0FiOFRpLXlBYmJpWkV1ME5xS3ZPR2I0aGhVUFo4Zm1EaDRRMHlUNEJ5V2dxWjhSRjNWdXVKalN4US1sNjZ2WXVOc3lrSjZueS1aVUVKaFY3ZzlPNmtpQkR6LUU2eXoxMU00NktvYU5IQQ?oc=5",
+      "source_name": "Moomoo",
+      "published_at": "2026-12-03T15:34:23.000Z",
+      "stage": "Unspecified",
       "sector": "AI & ML",
-      "amount_usd_m": 290,
-      "confidence": 0.96,
+      "amount_usd_m": null,
+      "confidence": 0.51,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -185,28 +251,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 80,
       "confidence": 0.81,
-      "location": {
-        "city": "Foster City",
-        "state": "CA",
-        "lat": 37.5585,
-        "lon": -122.2711,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1266109845",
-      "vc_id": "scale-vp",
-      "vc_name": "Scale Venture Partners",
-      "company": "Outset",
-      "title": "Outset Raises $80 Million Series C to Bring Customer Understanding Into Every Decision - Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWThuTDJLM2dLUXREdHpUaGNGNHFpSFdsbzB6NV9iMW9SMkFFUGZvR0QwRlpHM1dxQTFibE1YYXRIM01fTzNvNmZQNm5jYm5GYnFmQkxnMW9xSVIyZ3hDS0ZncmFRWXlNbzV3S21FcjJPV05xeHhFQmdEM1hNeGxxUmc2VEFVSkQxVVlXd25vUjAyWWU2emZvSjlJUQ?oc=5",
-      "source_name": "Yahoo Finance",
-      "published_at": "2026-12-02T14:00:00.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 80,
-      "confidence": 0.96,
       "location": {
         "city": "Foster City",
         "state": "CA",
@@ -371,50 +415,6 @@
       }
     },
     {
-      "id": "deal_699562013",
-      "vc_id": "redpoint",
-      "vc_name": "Redpoint Ventures",
-      "company": "Augment",
-      "title": "Augment Raises $100M Series B to Scale Supply Chain’s Leading Agentic AI Platform - Business Wire",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXlmSVJHaHhEbFhhelJLLWIxNlNFcl96V2lXSllaRGZzUHpzRE5mY0NzRHZ2WklWQkxFbTkxbk44eDRrSW1paXVic3hYUGxZUFQybDcwclFXY005aE5JeEZMUkMtZlBXR2RsdGtxdURHSF9oamZaTUc2bmlOT0tuamRtcnl2OTdDcVpSVXlhMXg2YlVKUkJSUFZGQW9jVU1xMWV6aHhiYmc3ZTVHaF9pN0ZUam9wRGRoUnNhVkF6eWc2SlVpVGpBTkZhVks1VlhUSXI1ZVlB?oc=5",
-      "source_name": "Business Wire",
-      "published_at": "2026-12-01T15:33:51.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 100,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_978408295",
-      "vc_id": "slow",
-      "vc_name": "Slow Ventures",
-      "company": "Unknown",
-      "title": "Eximius Ventures - India’s pre-seed investment firm - yespress.io",
-      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iYzJERGdXTUw3ajF3ZVMtQzlma0VhVXU3MXAwNjNWblp2cE1YVkR0cUVkaHZ6VUZpS2s5R190R3NNRFczZW9JVkZXR0c?oc=5",
-      "source_name": "yespress.io",
-      "published_at": "2026-11-28T02:47:18.000Z",
-      "stage": "Pre-Seed",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.56,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_180829608",
       "vc_id": "human-capital",
       "vc_name": "Human Capital",
@@ -498,6 +498,28 @@
         "state": "CA",
         "lat": 37.3861,
         "lon": -122.0839,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_249664987",
+      "vc_id": "amplify",
+      "vc_name": "Amplify Partners",
+      "company": "London-based Boltz",
+      "title": "London-based Boltz raises $110M Series A - Tech.eu",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvc2lVbjcyc3IwaWV1TWN1LXRYTDhWdzhyMU82QUpDNmtveGVQQ3RseGhWTVNERmJ3aXNuLUFFSXV1cEFFak5yWjlya1FZS1M2b2RUeVI3NC1ObWVxbUhaUUt0RzU2OE5LdjhYZF9icDM3czJ5RXc?oc=5",
+      "source_name": "Tech.eu",
+      "published_at": "2026-11-19T08:00:00.000Z",
+      "stage": "Series A",
+      "sector": "AI & ML",
+      "amount_usd_m": 110,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1031,6 +1053,28 @@
       }
     },
     {
+      "id": "deal_1715603830",
+      "vc_id": "amplify",
+      "vc_name": "Amplify Partners",
+      "company": "Unknown",
+      "title": "Dell Technologies Capital - Enterprise Venture Investment Practice - yespress.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0NmozUkhPSm5UZGJtVEVqLVJKdXNyYWFfSDlKNVlVazhFcDFUZ09ETVQzczFpWjlVc2diQjBmTGR3Wnl2QzliV3dBMGpjUkZRMEFLaGNfRmM?oc=5",
+      "source_name": "yespress.io",
+      "published_at": "2026-11-15T21:25:31.000Z",
+      "stage": "Unspecified",
+      "sector": "Other",
+      "amount_usd_m": null,
+      "confidence": 0.41,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_621114055",
       "vc_id": "intel-capital",
       "vc_name": "Intel Capital",
@@ -1075,6 +1119,50 @@
       }
     },
     {
+      "id": "deal_2010462031",
+      "vc_id": "bessemer",
+      "vc_name": "Bessemer Venture Partners",
+      "company": "Helsing backer Plural",
+      "title": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGZvY0Exc3ZaVXhZQ0YwQkMwT0syemI0SHloSXQ5ZV8xT1hPNDd6ZU1rNDVwbW1KeWxvdzhPMUlSbU8tblVIOVJ0WlUyMFBDN0hVdm1wNUtNN1Rlamh4Z2xzNmpFZ1JIUzN3bzZJaUhRQV82amZ3R0VKcHdFelR6SkNmaGhmUC1wajFMV0p0clMyMVFEb0JhVmk4d1BySUpD?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-15T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 1100,
+      "confidence": 0.81,
+      "location": {
+        "city": "Redwood City",
+        "state": "CA",
+        "lat": 37.4852,
+        "lon": -122.2364,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1065833131",
+      "vc_id": "uncork",
+      "vc_name": "Uncork Capital",
+      "company": "Helsing backer Plural",
+      "title": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGZvY0Exc3ZaVXhZQ0YwQkMwT0syemI0SHloSXQ5ZV8xT1hPNDd6ZU1rNDVwbW1KeWxvdzhPMUlSbU8tblVIOVJ0WlUyMFBDN0hVdm1wNUtNN1Rlamh4Z2xzNmpFZ1JIUzN3bzZJaUhRQV82amZ3R0VKcHdFelR6SkNmaGhmUC1wajFMV0p0clMyMVFEb0JhVmk4d1BySUpD?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-11-15T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 1100,
+      "confidence": 0.81,
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_519281782",
       "vc_id": "kleiner-perkins",
       "vc_name": "Kleiner Perkins",
@@ -1092,6 +1180,28 @@
         "state": "CA",
         "lat": 37.453,
         "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1155115706",
+      "vc_id": "qed",
+      "vc_name": "QED Investors",
+      "company": "Unknown",
+      "title": "Who Owns Current Bank? Investors, Control and Funding History - AI Funding Tracker",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfQmJwSi03OHltM25CNjdZWlE1MWFwaXZ0VXg2TVo5cGZsWWZFb1YwbzdZTXpxUjZXYkZsRWVvVDZTU0F1UjNpc0lFTktadUdpTzZUbjJYZW5nQk9oS1A5eQ?oc=5",
+      "source_name": "AI Funding Tracker",
+      "published_at": "2026-11-14T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.51,
+      "location": {
+        "city": "Alexandria",
+        "state": "VA",
+        "lat": 38.8048,
+        "lon": -77.0469,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1601,28 +1711,6 @@
         "method": "city_keyword",
         "confidence": 0.68
       }
-    },
-    {
-      "id": "deal_1303820031",
-      "vc_id": "ivp",
-      "vc_name": "IVP",
-      "company": "Supercell",
-      "title": "Supercell Raises Super-Charged $130M Round Co-Led by IVP, Index - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaE4wSGNqTnF3YVNnZkN3OUh6NVgycFVtTlpoUGpNMUtWUlhaUjdTLXBGTjdNMFdXX3R4eXltSDN1S2FTMkk1WXEtUzhueUVvWjhacXNhUzlGZUFLaG1mR2RwYWF2ZExyeERHOENJa1VSTWlXTmtBV3RoLXNpZ2F5ajB3d213bmRScU5QVU5KTUZKMHZaaEZXbWFSMEZEZU5oVS14WQ?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-11-07T11:19:08.000Z",
-      "stage": "Growth",
-      "sector": "AI & ML",
-      "amount_usd_m": 130,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
     }
   ],
   "bubbles": [
@@ -1632,18 +1720,18 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 19,
-      "weighted_score": 86.6,
-      "latest_at": "2026-12-04T08:23:31.000Z",
-      "amount_usd_m_total": 73315,
+      "deal_count": 21,
+      "weighted_score": 93.33,
+      "latest_at": "2026-12-04T18:11:31.000Z",
+      "amount_usd_m_total": 78905,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 15
+          "count": 16
         },
         {
           "name": "Other",
-          "count": 3
+          "count": 4
         },
         {
           "name": "Semis, Robotics & Hardware",
@@ -1652,12 +1740,12 @@
       ],
       "top_vcs": [
         {
-          "name": "Felicis",
-          "count": 3
+          "name": "Altimeter Capital",
+          "count": 5
         },
         {
-          "name": "Altimeter Capital",
-          "count": 2
+          "name": "Amplify Partners",
+          "count": 3
         },
         {
           "name": "New Enterprise Associates",
@@ -1672,17 +1760,17 @@
       "lat": 37.7749,
       "lon": -122.4194,
       "deal_count": 17,
-      "weighted_score": 58.99,
-      "latest_at": "2026-12-05T00:23:41.000Z",
-      "amount_usd_m_total": 21043.1,
+      "weighted_score": 60.4,
+      "latest_at": "2026-12-06T20:23:58.000Z",
+      "amount_usd_m_total": 22132,
       "top_sectors": [
         {
           "name": "Other",
-          "count": 10
+          "count": 9
         },
         {
           "name": "AI & ML",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Fintech",
@@ -1696,7 +1784,7 @@
         },
         {
           "name": "Human Capital",
-          "count": 4
+          "count": 3
         },
         {
           "name": "Slow Ventures",
@@ -1736,6 +1824,33 @@
         {
           "name": "Samsung Next",
           "count": 2
+        }
+      ]
+    },
+    {
+      "key": "Boston,MA",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 5,
+      "weighted_score": 16.25,
+      "latest_at": "2026-12-07T10:23:30.000Z",
+      "amount_usd_m_total": 237,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 4
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Battery Ventures",
+          "count": 5
         }
       ]
     },
@@ -1837,42 +1952,15 @@
       ]
     },
     {
-      "key": "Boston,MA",
-      "city": "Boston",
-      "state": "MA",
-      "lat": 42.3601,
-      "lon": -71.0589,
-      "deal_count": 4,
-      "weighted_score": 12.43,
-      "latest_at": "2026-11-17T08:00:00.000Z",
-      "amount_usd_m_total": 137,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 3
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Battery Ventures",
-          "count": 4
-        }
-      ]
-    },
-    {
-      "key": "Foster City,CA",
-      "city": "Foster City",
+      "key": "Redwood City,CA",
+      "city": "Redwood City",
       "state": "CA",
-      "lat": 37.5585,
-      "lon": -122.2711,
+      "lat": 37.4852,
+      "lon": -122.2364,
       "deal_count": 2,
-      "weighted_score": 8.99,
-      "latest_at": "2026-12-02T14:19:22.000Z",
-      "amount_usd_m_total": 160,
+      "weighted_score": 9.46,
+      "latest_at": "2026-11-18T16:15:56.000Z",
+      "amount_usd_m_total": 1210,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1881,7 +1969,30 @@
       ],
       "top_vcs": [
         {
-          "name": "Scale Venture Partners",
+          "name": "Bessemer Venture Partners",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "Alexandria,VA",
+      "city": "Alexandria",
+      "state": "VA",
+      "lat": 38.8048,
+      "lon": -77.0469,
+      "deal_count": 2,
+      "weighted_score": 6.32,
+      "latest_at": "2026-11-17T08:00:00.000Z",
+      "amount_usd_m_total": 250,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 2
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "QED Investors",
           "count": 2
         }
       ]
@@ -1937,52 +2048,6 @@
       ]
     },
     {
-      "key": "Redwood City,CA",
-      "city": "Redwood City",
-      "state": "CA",
-      "lat": 37.4852,
-      "lon": -122.2364,
-      "deal_count": 1,
-      "weighted_score": 4.61,
-      "latest_at": "2026-11-18T16:15:56.000Z",
-      "amount_usd_m_total": 110,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Bessemer Venture Partners",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Alexandria,VA",
-      "city": "Alexandria",
-      "state": "VA",
-      "lat": 38.8048,
-      "lon": -77.0469,
-      "deal_count": 1,
-      "weighted_score": 4.21,
-      "latest_at": "2026-11-17T08:00:00.000Z",
-      "amount_usd_m_total": 250,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "QED Investors",
-          "count": 1
-        }
-      ]
-    },
-    {
       "key": "Santa Clara,CA",
       "city": "Santa Clara",
       "state": "CA",
@@ -2005,6 +2070,29 @@
         },
         {
           "name": "Dell Technologies Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Foster City,CA",
+      "city": "Foster City",
+      "state": "CA",
+      "lat": 37.5585,
+      "lon": -122.2711,
+      "deal_count": 1,
+      "weighted_score": 3.72,
+      "latest_at": "2026-12-02T14:19:22.000Z",
+      "amount_usd_m_total": 80,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Scale Venture Partners",
           "count": 1
         }
       ]
