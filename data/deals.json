@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:09:38.810Z",
+  "generated_at": "2026-12-12T05:47:42.511Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,11 +9,11 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 67,
-    "total_deals": 67,
+    "scraped_deals": 66,
+    "total_deals": 66,
     "demo_mode": false,
-    "deals_with_coordinates": 67,
-    "runtime_ms": 4278,
+    "deals_with_coordinates": 66,
+    "runtime_ms": 4537,
     "note": "",
     "error_sample": []
   },
@@ -85,28 +85,6 @@
       }
     },
     {
-      "id": "deal_88751549",
-      "vc_id": "dcvc",
-      "vc_name": "DCVC",
-      "company": "Tesser Atomics",
-      "title": "Tesser Atomics Raises $5 Million Seed Round Led by DCVC to Bring Nuclear Power to Commercial Shipping - Yahoo Finance UK",
-      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1o5X3FLOE1waTBuTmdEVWdsMWc1WHJWdWhHOFREeE93eFJMTm0wa1V0LVduTXZ1LWFBc1c3ZmoyZ1ZtQUoxOW5teHdFbE1VY2poRGx0cmRyNWtJRWx2RWlCcTJuSkdQUU82UzNRM1BiN1FVOUgyVDI0YU5EMjRzX1htbW5JRzQ?oc=5",
-      "source_name": "Yahoo Finance UK",
-      "published_at": "2026-12-09T16:28:00.000Z",
-      "stage": "Seed",
-      "sector": "AI & ML",
-      "amount_usd_m": 5,
-      "confidence": 0.96,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_248319160",
       "vc_id": "tcv",
       "vc_name": "TCV",
@@ -146,6 +124,50 @@
         "state": "CA",
         "lat": 37.453,
         "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1375802512",
+      "vc_id": "sapphire",
+      "vc_name": "Sapphire Ventures",
+      "company": "Exclusive: Exa, the search engine built for AI agents,",
+      "title": "Exclusive: Exa, the search engine built for AI agents, raises $500 million Series D - Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDhpdWFDOXd0ajBpR2Z0cHo3TXhJRmFvNjA4eS1tbHl2VllqS19EMXFpZlNhdTFwY3E0WW9WQWI1VXJmaHNTMXVtLXV1SnV3aTNVQ1VYSVFHRXZpaWR2eEVhajZFRDE5QjV6QnY1dklualA0T2ExX2RFY0hOaEJfOUVmbTdfeFdOMjNDRWJhdDZoY1M1eXRGR05uSXZjNEtwSnlsNHlHMUVjc1E?oc=5",
+      "source_name": "Fortune",
+      "published_at": "2026-12-09T11:28:00.000Z",
+      "stage": "Series D+",
+      "sector": "AI & ML",
+      "amount_usd_m": 500,
+      "confidence": 0.96,
+      "location": {
+        "city": "Palo Alto",
+        "state": "CA",
+        "lat": 37.4419,
+        "lon": -122.143,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_2030775033",
+      "vc_id": "capitalg",
+      "vc_name": "CapitalG",
+      "company": "Mecka",
+      "title": "Mecka Raises $126M at $1.4B, 2 Months After Series B - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGlTSnV4M1VLX3lGQnVEcVdsZlpCa0dXUXpiWDZNYWllWGhoYXAtcnB6MXc1QW1JR3FNdXkyZkJxMFdYNHl4SFlMNEIway1RZDVoV1lUWWJzTGliUHJmdk5xb1ExS3JRUWZxLXQ4eTZXbzk0Z1BNa2w4STN0QXZ6Z042VDQyQlV5b1NpTzBYYVNDUQ?oc=5",
+      "source_name": "shattered.io",
+      "published_at": "2026-12-09T07:50:19.000Z",
+      "stage": "Series B",
+      "sector": "AI & ML",
+      "amount_usd_m": 126,
+      "confidence": 0.96,
+      "location": {
+        "city": "Mountain View",
+        "state": "CA",
+        "lat": 37.3861,
+        "lon": -122.0839,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -243,9 +265,9 @@
       "vc_id": "voyager",
       "vc_name": "Voyager Capital",
       "company": "Advancing ag automation: Burro",
-      "title": "Advancing ag automation: Burro raises $30 million Series C round to scale tech - agnavigator.com",
+      "title": "Advancing ag automation: Burro raises $30 million Series C round to scale tech - FeedNavigator.com",
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19JbUNFREdjN0JBVkcwSVI0aGFPaURrV1NTY3Zpd2dMY09kZzktcnluWWRsTlVzT0ttU081T2o2b3o2LW4xVDBLVTF5bl92R0R0RjEwZ3hrVW5sMFZhSFc2VVM1ZVUzZGFQVDN4azlEa19URDdTaElYSVlEeEZrWjdpT2hVYnBjZXlXalp1QnBIUk85cUduTGNBU3BXYURNSnc0TmtGUjdGZw?oc=5",
-      "source_name": "agnavigator.com",
+      "source_name": "FeedNavigator.com",
       "published_at": "2026-12-08T15:28:49.000Z",
       "stage": "Series C",
       "sector": "AI & ML",
@@ -330,15 +352,15 @@
       "id": "deal_794123627",
       "vc_id": "f-prime",
       "vc_name": "F-Prime Capital",
-      "company": "Fierce Biotech Fundraising Tracker '26: Vivace",
-      "title": "Fierce Biotech Fundraising Tracker '26: Vivace closes $140M series E; Georgiamune grabs $95M series B - Fierce Biotech",
+      "company": "Unknown",
+      "title": "Fierce Biotech Fundraising Tracker '26: Priothera snags $90M series B to support AML phase 3 - Fierce Biotech",
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
       "source_name": "Fierce Biotech",
       "published_at": "2026-12-08T08:00:00.000Z",
       "stage": "Series B",
       "sector": "AI & ML",
-      "amount_usd_m": 140,
-      "confidence": 0.96,
+      "amount_usd_m": 90,
+      "confidence": 0.86,
       "location": {
         "city": "Cambridge",
         "state": "MA",
@@ -388,28 +410,6 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_2074783406",
-      "vc_id": "nea",
-      "vc_name": "New Enterprise Associates",
-      "company": "AI data startup Datology",
-      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-      "source_name": "Reuters",
-      "published_at": "2026-12-07T10:23:30.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 100,
-      "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -481,18 +481,40 @@
       }
     },
     {
-      "id": "deal_500747723",
-      "vc_id": "ivp",
-      "vc_name": "IVP",
-      "company": "Inference startup Baseten",
-      "title": "Inference startup Baseten raises $3B at $30B valuation - TechCrunch",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-03T23:49:46.000Z",
+      "id": "deal_126650077",
+      "vc_id": "general-catalyst",
+      "vc_name": "General Catalyst",
+      "company": "Unknown",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-03T20:13:43.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
-      "amount_usd_m": 3000,
-      "confidence": 0.81,
+      "amount_usd_m": 78000,
+      "confidence": 0.71,
+      "location": {
+        "city": "Cambridge",
+        "state": "MA",
+        "lat": 42.3736,
+        "lon": -71.1097,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1269496491",
+      "vc_id": "khosla",
+      "vc_name": "Khosla Ventures",
+      "company": "Unknown",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-03T20:13:43.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 78000,
+      "confidence": 0.71,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -503,23 +525,23 @@
       }
     },
     {
-      "id": "deal_15502523",
-      "vc_id": "altimeter",
-      "vc_name": "Altimeter Capital",
-      "company": "Inference startup Baseten",
-      "title": "Inference startup Baseten raises $3B at $30B valuation - TechCrunch",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-03T23:49:46.000Z",
+      "id": "deal_1475670163",
+      "vc_id": "founders-fund",
+      "vc_name": "Founders Fund",
+      "company": "Unknown",
+      "title": "AI startup Cognition valued at $78 billion in $3 billion funding round - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-03T20:13:43.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
-      "amount_usd_m": 3000,
-      "confidence": 0.81,
+      "amount_usd_m": 78000,
+      "confidence": 0.71,
       "location": {
-        "city": "Menlo Park",
+        "city": "San Francisco",
         "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
+        "lat": 37.7749,
+        "lon": -122.4194,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -547,6 +569,50 @@
       }
     },
     {
+      "id": "deal_2115547295",
+      "vc_id": "ivp",
+      "vc_name": "IVP",
+      "company": "Inference startup Baseten",
+      "title": "Inference startup Baseten raises $3B at $30B valuation - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 3000,
+      "confidence": 0.81,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1663169755",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
+      "company": "Inference startup Baseten",
+      "title": "Inference startup Baseten raises $3B at $30B valuation - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 3000,
+      "confidence": 0.81,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1426112148",
       "vc_id": "felicis",
       "vc_name": "Felicis",
@@ -559,28 +625,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 290,
       "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1176489389",
-      "vc_id": "nea",
-      "vc_name": "New Enterprise Associates",
-      "company": "GiveCorps",
-      "title": "GiveCorps Closes $822,000 Angel Round - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHBJNzBEc2ZtNmJ3Z3QxZXh6S28zNC16U2FoODk5THNTbGY2T2NxSXNhV1dEbmFlanRKRU9uU2F3UlprY2VtQ2w3RVB6XzFUWEpweWlIVm9wZGFuMW5fempRZnZLUEpwQjR5cDY3VVRaUmlZcWxCVWV1OWpXU09BaFhVcEoxQQ?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-12-02T09:29:15.000Z",
-      "stage": "Seed",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.66,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -965,28 +1009,6 @@
       }
     },
     {
-      "id": "deal_1605745963",
-      "vc_id": "insight",
-      "vc_name": "Insight Partners",
-      "company": "Unknown",
-      "title": "Aevius Launches with $22 Million in Funding to Make Medicine Computable - Business Wire",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQmROS0doTjBnd2dWNzlUZy1tRmFrNmVOSzFDbWlWZ254YnVScmtlbGlxWFdKWUswazhQaHNRWDQ1OFFyYTFJU3B4UEVJd21vSEVqbGdRSE84R3NpZktPaVRwa0JUeU1KdVFLVnJmUy1tLTE5Rzd4Vzc0QlU2akdwYkJsdm1kSzNheUd2Q0dWX2ZDYmx4Tnc1cEVEWFNrRGtObXY1MV9vc3B3aXBONFcwclk1TWlMSjVrdWltOTNKNjVIRlVIbUpSUkNR?oc=5",
-      "source_name": "Business Wire",
-      "published_at": "2026-11-17T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "Other",
-      "amount_usd_m": 22,
-      "confidence": 0.61,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1707252217",
       "vc_id": "benchmark",
       "vc_name": "Benchmark",
@@ -1097,6 +1119,28 @@
       }
     },
     {
+      "id": "deal_1981061903",
+      "vc_id": "samsung-next",
+      "vc_name": "Samsung Next",
+      "company": "Exclusive | Genesis AI, a Robotics Startup,",
+      "title": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million - WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
+      "source_name": "WSJ",
+      "published_at": "2026-11-17T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 500,
+      "confidence": 0.81,
+      "location": {
+        "city": "Mountain View",
+        "state": "CA",
+        "lat": 37.3861,
+        "lon": -122.0839,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_503587859",
       "vc_id": "nea",
       "vc_name": "New Enterprise Associates",
@@ -1158,28 +1202,6 @@
         "state": "CA",
         "lat": 37.453,
         "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_164828089",
-      "vc_id": "bcv",
-      "vc_name": "Bain Capital Ventures",
-      "company": "UK chip startup Fractile",
-      "title": "UK chip startup Fractile raises $720 million in Series C - Evertiq",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSU1fRjhSbldfNnlWNmVJS0w2Z3BtOF9zWXhVbnV5emkwbnlRdEp6eDB1YnQ1YXJWaXhIcy1aUENTSUdwNEJZeVZPNVlxZHVZT0xjRTYtVUEwVl91c2Nta3FkUnVzNUdPUG1JWjRZM2tULS05bkFPN1ZLTjdNVV8yNjc4aVp5cnlzZURuWG0yY0hvNTlpRFE?oc=5",
-      "source_name": "Evertiq",
-      "published_at": "2026-11-16T08:00:00.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 720,
-      "confidence": 0.96,
-      "location": {
-        "city": "Boston",
-        "state": "MA",
-        "lat": 42.3601,
-        "lon": -71.0589,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1317,28 +1339,6 @@
       }
     },
     {
-      "id": "deal_1887244165",
-      "vc_id": "capitalg",
-      "vc_name": "CapitalG",
-      "company": "Unknown",
-      "title": "CapitalG leads $300m round for AI agent startup LangChain - Tech in Asia",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWd6TmhrSTRDYl92UzlsQklyWGlna3JEbmxGZ2pFbTVTQWZQbGhHVmpRRkJEeWEtUS1mRUtsZGpsZ3Z2OVZHaTFDMUhFaFB4NHlnQnV6bVN6bGNBV3piSG9xamlIX1JOOWxaRzVSUDZlMEgza1BPZXNjSTBfbUtMVThqMXQ?oc=5",
-      "source_name": "Tech in Asia",
-      "published_at": "2026-11-14T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 300,
-      "confidence": 0.71,
-      "location": {
-        "city": "Mountain View",
-        "state": "CA",
-        "lat": 37.3861,
-        "lon": -122.0839,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_988423493",
       "vc_id": "ivp",
       "vc_name": "IVP",
@@ -1405,36 +1405,14 @@
       }
     },
     {
-      "id": "deal_16345251",
-      "vc_id": "battery",
-      "vc_name": "Battery Ventures",
-      "company": "Mirendil",
-      "title": "Mirendil Raises $1B to Democratize Frontier AI R&D - Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGUweUdzR0EtWEpvQXBIS3p5Q0dXdzdObmsxeGRjTFRUV0VvVXFJdFBqLVZTXzE4c0E1SFhvYTJtZjlqakJkRkhiWmNoZDl3MTVQaHczTFhrRFJYWHg2SWp2NkdtZzh2N3pWaXA4eWlMWDd3cVN1SlFYdHB4LXREc3FMbnZldE9BTWVQYkdrSXRLcmVCaUM4bmFQRm9RRXRUNWVrbXhB?oc=5",
-      "source_name": "Yahoo Finance",
-      "published_at": "2026-11-12T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 1000,
-      "confidence": 0.81,
-      "location": {
-        "city": "Boston",
-        "state": "MA",
-        "lat": 42.3601,
-        "lon": -71.0589,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1486052667",
+      "id": "deal_1457178623",
       "vc_id": "kleiner-perkins",
       "vc_name": "Kleiner Perkins",
       "company": "This Startup",
       "title": "This Startup Raised $1 Billion to Build AI Faster and With Fewer Humans - WSJ",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkxPOGVxOXJ1ZHo1Wjh4YjRHamNPWFZUUXhWMG1FSU5EUmZRcHZ2QXRyWk5Va1hiRFEyOHdlZGZkNTkwYjJkVUh6Y3l4TVhuTnFiSDRfa2M4amV6ODc5MnFSVi0xd3ZsTzVEZ2lEdlNfVE1OX2ZKSkJDZDlaUHNFV3JsVHhMX3ZEOGlrdEpRMEtTMGxyck1kbVlPSWhnSmZuelVZRnRNcUR2M0dULWJpd3phaGRoOXc5WXVz?oc=5",
       "source_name": "WSJ",
-      "published_at": "2026-11-12T08:00:00.000Z",
+      "published_at": "2026-11-13T01:34:38.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
       "amount_usd_m": 1000,
@@ -1500,10 +1478,10 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 24,
-      "weighted_score": 103.17,
+      "deal_count": 23,
+      "weighted_score": 103.5,
       "latest_at": "2026-12-09T15:34:49.000Z",
-      "amount_usd_m_total": 54733,
+      "amount_usd_m_total": 132633,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1511,7 +1489,7 @@
         },
         {
           "name": "Other",
-          "count": 5
+          "count": 4
         },
         {
           "name": "Semis, Robotics & Hardware",
@@ -1520,16 +1498,16 @@
       ],
       "top_vcs": [
         {
-          "name": "New Enterprise Associates",
-          "count": 3
-        },
-        {
           "name": "Felicis",
           "count": 3
         },
         {
           "name": "Amplify Partners",
           "count": 3
+        },
+        {
+          "name": "TCV",
+          "count": 2
         }
       ]
     },
@@ -1539,10 +1517,10 @@
       "state": "CA",
       "lat": 37.7749,
       "lon": -122.4194,
-      "deal_count": 13,
-      "weighted_score": 46.17,
+      "deal_count": 14,
+      "weighted_score": 52.78,
       "latest_at": "2026-12-10T16:33:48.000Z",
-      "amount_usd_m_total": 463,
+      "amount_usd_m_total": 78463,
       "top_sectors": [
         {
           "name": "Other",
@@ -1550,7 +1528,7 @@
         },
         {
           "name": "AI & ML",
-          "count": 5
+          "count": 6
         },
         {
           "name": "Fintech",
@@ -1578,14 +1556,14 @@
       "state": "CA",
       "lat": 37.3861,
       "lon": -122.0839,
-      "deal_count": 7,
-      "weighted_score": 25.48,
+      "deal_count": 8,
+      "weighted_score": 30.87,
       "latest_at": "2026-12-10T08:14:15.000Z",
-      "amount_usd_m_total": 995,
+      "amount_usd_m_total": 1321,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Other",
@@ -1598,11 +1576,42 @@
           "count": 3
         },
         {
-          "name": "Gradient Ventures",
+          "name": "Samsung Next",
           "count": 2
         },
         {
-          "name": "Samsung Next",
+          "name": "Gradient Ventures",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "Palo Alto,CA",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lon": -122.143,
+      "deal_count": 5,
+      "weighted_score": 20.16,
+      "latest_at": "2026-12-09T11:28:00.000Z",
+      "amount_usd_m_total": 647,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 5
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "DCVC",
+          "count": 3
+        },
+        {
+          "name": "Sapphire Ventures",
+          "count": 1
+        },
+        {
+          "name": "Costanoa Ventures",
           "count": 1
         }
       ]
@@ -1613,14 +1622,14 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 5,
-      "weighted_score": 20.02,
+      "deal_count": 4,
+      "weighted_score": 17.05,
       "latest_at": "2026-12-07T13:43:44.000Z",
-      "amount_usd_m_total": 10060,
+      "amount_usd_m_total": 10038,
       "top_sectors": [
         {
           "name": "Other",
-          "count": 4
+          "count": 3
         },
         {
           "name": "AI & ML",
@@ -1633,65 +1642,11 @@
           "count": 2
         },
         {
-          "name": "Insight Partners",
-          "count": 2
-        },
-        {
           "name": "Coatue",
           "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Palo Alto,CA",
-      "city": "Palo Alto",
-      "state": "CA",
-      "lat": 37.4419,
-      "lon": -122.143,
-      "deal_count": 5,
-      "weighted_score": 16.63,
-      "latest_at": "2026-12-09T16:28:00.000Z",
-      "amount_usd_m_total": 152,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 5
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "DCVC",
-          "count": 4
         },
         {
-          "name": "Costanoa Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Boston,MA",
-      "city": "Boston",
-      "state": "MA",
-      "lat": 42.3601,
-      "lon": -71.0589,
-      "deal_count": 3,
-      "weighted_score": 14.84,
-      "latest_at": "2026-12-07T10:23:30.000Z",
-      "amount_usd_m_total": 1820,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 3
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Battery Ventures",
-          "count": 2
-        },
-        {
-          "name": "Bain Capital Ventures",
+          "name": "Insight Partners",
           "count": 1
         }
       ]
@@ -1702,20 +1657,24 @@
       "state": "MA",
       "lat": 42.3736,
       "lon": -71.1097,
-      "deal_count": 2,
-      "weighted_score": 9.71,
+      "deal_count": 3,
+      "weighted_score": 16.03,
       "latest_at": "2026-12-08T08:00:00.000Z",
-      "amount_usd_m_total": 250,
+      "amount_usd_m_total": 78200,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 2
+          "count": 3
         }
       ],
       "top_vcs": [
         {
           "name": "F-Prime Capital",
           "count": 2
+        },
+        {
+          "name": "General Catalyst",
+          "count": 1
         }
       ]
     },
@@ -1807,6 +1766,29 @@
       "top_vcs": [
         {
           "name": "Intel Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Boston,MA",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 1,
+      "weighted_score": 3.81,
+      "latest_at": "2026-12-07T10:23:30.000Z",
+      "amount_usd_m_total": 100,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Battery Ventures",
           "count": 1
         }
       ]
