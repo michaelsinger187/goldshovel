@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:58:46.808Z",
+  "generated_at": "2026-12-17T05:43:22.897Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -7,39 +7,22 @@
     "concurrency": 8
   },
   "meta": {
-    "requests_succeeded": 100,
-    "requests_failed": 0,
-    "scraped_deals": 60,
-    "total_deals": 60,
+    "requests_succeeded": 99,
+    "requests_failed": 1,
+    "scraped_deals": 54,
+    "total_deals": 54,
     "demo_mode": false,
-    "deals_with_coordinates": 60,
-    "runtime_ms": 4785,
+    "deals_with_coordinates": 54,
+    "runtime_ms": 4850,
     "note": "",
-    "error_sample": []
+    "error_sample": [
+      {
+        "vc": "lightspeed",
+        "error": "HTTP 429"
+      }
+    ]
   },
   "deals": [
-    {
-      "id": "deal_1636810139",
-      "vc_id": "benchmark",
-      "vc_name": "Benchmark",
-      "company": "Unknown",
-      "title": "Treasury's Latest Moves: Fast-Track For Foreign Investors & Outbound AI Investment Inquiry - Legal 500",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQi1zWDR1cWdLNk9waXlIZzJDN1ZGYk9teTFQYmVMWHlNamRZWXNBalFpcXJIX1FiQ1o4YkFJeXdqUlRFbmNRbDNVdXNaZ0lPemRxVnpYcDJEMmY2S2MtZlR4QTJadFVKcGxib1NvVnpFVjdOdkZrc1BkNE45aDFTc0x1RWlUd1JjNUNHZTItRDVMa0NZMWd2dF9zV25OamROZHg1OGtWTHRDQmhuaG9SUHpVVUVCanZScXlELTBXb1ByOWFtbURwU1l6dzRVWTFKUnQyR0Z3X1hNQl9lbVNMcEJFVDZKRUROY0JLU1hEclQ?oc=5",
-      "source_name": "Legal 500",
-      "published_at": "2026-12-16T20:15:29.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.51,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
     {
       "id": "deal_511768580",
       "vc_id": "coatue",
@@ -67,9 +50,9 @@
       "vc_id": "coatue",
       "vc_name": "Coatue",
       "company": "Unknown",
-      "title": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round - Bloomberg",
+      "title": "Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round - Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVJyVTBqMkh3UkJRQjNVT053RG9tQ1F2YkVRbmh0S3pWTGE4Qk84YkN4T085WUZVZnV6QUFCSW5UZi1XcDNYQllDMFB6NGtwOFpyeVFYWXRwTW0yelpUWm9TR1ZIVGkwSkZkRUVsMUYzaGNlZlY1Si1Cd3ZnNnJPNmRDdUFoa3RMTTVNczUzN3FzRWktSUNnOHluSTYyYWo4SV9vV2xOX0pWVUNodHc?oc=5",
-      "source_name": "Bloomberg",
+      "source_name": "Bloomberg.com",
       "published_at": "2026-12-16T13:00:14.000Z",
       "stage": "Unspecified",
       "sector": "Other",
@@ -393,28 +376,6 @@
       }
     },
     {
-      "id": "deal_1970868953",
-      "vc_id": "voyager",
-      "vc_name": "Voyager Capital",
-      "company": "Advancing ag automation: Burro",
-      "title": "Advancing ag automation: Burro raises $30 million Series C round to scale tech - agnavigator.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19JbUNFREdjN0JBVkcwSVI0aGFPaURrV1NTY3Zpd2dMY09kZzktcnluWWRsTlVzT0ttU081T2o2b3o2LW4xVDBLVTF5bl92R0R0RjEwZ3hrVW5sMFZhSFc2VVM1ZVUzZGFQVDN4azlEa19URDdTaElYSVlEeEZrWjdpT2hVYnBjZXlXalp1QnBIUk85cUduTGNBU3BXYURNSnc0TmtGUjdGZw?oc=5",
-      "source_name": "agnavigator.com",
-      "published_at": "2026-12-08T15:28:49.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 30,
-      "confidence": 0.96,
-      "location": {
-        "city": "Seattle",
-        "state": "WA",
-        "lat": 47.6062,
-        "lon": -122.3321,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1854116056",
       "vc_id": "dcvc",
       "vc_name": "DCVC",
@@ -459,6 +420,28 @@
       }
     },
     {
+      "id": "deal_811603860",
+      "vc_id": "voyager",
+      "vc_name": "Voyager Capital",
+      "company": "Advancing ag automation: Burro",
+      "title": "Advancing ag automation: Burro raises $30 million Series C round to scale tech - agnavigator.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19JbUNFREdjN0JBVkcwSVI0aGFPaURrV1NTY3Zpd2dMY09kZzktcnluWWRsTlVzT0ttU081T2o2b3o2LW4xVDBLVTF5bl92R0R0RjEwZ3hrVW5sMFZhSFc2VVM1ZVUzZGFQVDN4azlEa19URDdTaElYSVlEeEZrWjdpT2hVYnBjZXlXalp1QnBIUk85cUduTGNBU3BXYURNSnc0TmtGUjdGZw?oc=5",
+      "source_name": "agnavigator.com",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "stage": "Series C",
+      "sector": "AI & ML",
+      "amount_usd_m": 30,
+      "confidence": 0.96,
+      "location": {
+        "city": "Seattle",
+        "state": "WA",
+        "lat": 47.6062,
+        "lon": -122.3321,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1380424857",
       "vc_id": "coatue",
       "vc_name": "Coatue",
@@ -481,14 +464,14 @@
       }
     },
     {
-      "id": "deal_2074783406",
+      "id": "deal_2036207071",
       "vc_id": "nea",
       "vc_name": "New Enterprise Associates",
       "company": "AI data startup Datology",
       "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
       "source_name": "Reuters",
-      "published_at": "2026-12-07T10:23:30.000Z",
+      "published_at": "2026-12-07T08:00:00.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
       "amount_usd_m": 100,
@@ -503,14 +486,14 @@
       }
     },
     {
-      "id": "deal_1542248527",
+      "id": "deal_1358271708",
       "vc_id": "battery",
       "vc_name": "Battery Ventures",
       "company": "AI data startup Datology",
       "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
       "source_name": "Reuters",
-      "published_at": "2026-12-07T10:23:30.000Z",
+      "published_at": "2026-12-07T08:00:00.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
       "amount_usd_m": 100,
@@ -547,35 +530,13 @@
       }
     },
     {
-      "id": "deal_1464533404",
-      "vc_id": "lightspeed",
-      "vc_name": "Lightspeed Venture Partners",
-      "company": "KERNEL",
-      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 60,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1007617196",
       "vc_id": "andreessen-horowitz",
       "vc_name": "Andreessen Horowitz",
       "company": "Unknown",
-      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg.com",
+      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXhHX1VMekROaWhXUk1VdVo5aGRVY0gtUWhxT0h3MGNWdTBlQWx3S3k5V1IxQndSQXZidmljSG5kNDJrTXdyRHljSWtVMzlmdHkwbnM1MDlNUWpKNXN4TFZBbjhlU09fdWFvRm9BeFBKMms4T2Q5RkJtaXZUSm5DaUVmdVdRdi1aYUJMa1M3SGFuOUtSdUdvTGJfaldzSGR2ak1ZVS1jbldQbFNLOWtJZHFpZ2J4bDZtb1F5bEo2dlg0eThXVzFR?oc=5",
-      "source_name": "Bloomberg.com",
+      "source_name": "Bloomberg",
       "published_at": "2026-12-03T08:00:00.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
@@ -625,72 +586,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 3000,
       "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_456375962",
-      "vc_id": "scale-vp",
-      "vc_name": "Scale Venture Partners",
-      "company": "Outset",
-      "title": "Outset Raises $80 Million Series C to Bring Customer Understanding Into Every Decision - Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWThuTDJLM2dLUXREdHpUaGNGNHFpSFdsbzB6NV9iMW9SMkFFUGZvR0QwRlpHM1dxQTFibE1YYXRIM01fTzNvNmZQNm5jYm5GYnFmQkxnMW9xSVIyZ3hDS0ZncmFRWXlNbzV3S21FcjJPV05xeHhFQmdEM1hNeGxxUmc2VEFVSkQxVVlXd25vUjAyWWU2emZvSjlJUQ?oc=5",
-      "source_name": "Yahoo Finance",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 80,
-      "confidence": 0.96,
-      "location": {
-        "city": "Foster City",
-        "state": "CA",
-        "lat": 37.5585,
-        "lon": -122.2711,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_373964530",
-      "vc_id": "felicis",
-      "vc_name": "Felicis",
-      "company": "TerraFirma",
-      "title": "TerraFirma Raises $290M Series B to Expand Robotic Construction Operations - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhsZ1U0eGNqeHF2VngtWF9GYnhEWGRWRGtaQ2RoQXlNVVVrbzFMeDdhR2tfMVZubzNudm5lSnR3bzdmMm9hejJSRDlEWkRNM0o4VTRhZHppcEFObUx2OVc4cXFoRW5VaGp0aWdSQURFd3dWSzBIb1pHMUhOWERWOFI4cnpWNmNWYjlkWTFGMElyQWxGb3c5VFdqa2p5VWZHbHNpdTk1NFdGN25BaE96Rw?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 290,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_110031466",
-      "vc_id": "felicis",
-      "vc_name": "Felicis",
-      "company": "TerraFirma",
-      "title": "TerraFirma Raises $290 Million Series B Led by Felicis to Grow Its Robotic Construction Operations - Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFBiMk1BNFZTUGFDLXA4OVhIN1k4YXlFODRub0VLYVZiSmk1OGdCcW05eDJZcC1RZDFhSVRxUHZUcE5maEUteG5tRlNUSUFsSkxLZXFiWFdnNVRHODU5UmFnYmRjRHo2SU9tOUZFWUFYT093Z0xMckxSZHFTTS1NbURhc0tSSEtEcjdXdkwxNmQtM2RfY25hODhmYW91Zw?oc=5",
-      "source_name": "Yahoo Finance",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 290,
-      "confidence": 0.96,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -867,28 +762,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 70,
       "confidence": 0.96,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_672797730",
-      "vc_id": "lux",
-      "vc_name": "Lux Capital",
-      "company": "Unknown",
-      "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm - GOV.UK",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMVd0d1pIejRXSFZEaGNMclpnTFg1ZlJFeUtSR3BVNGR2N1NYQUF5OEt3cm8yRVB0clJ5NjltRHZnaGRjck1LX2RWTXlYbm8xblpXN21CMjRmRG5ESHZSRXE2R1NpcnRnUDdqT0ktU3UwcG5xWXBrNmxTcXBQeEZrUU1Bemg1TlNLNXNDcjhfbkh5WmpDWFVyeVJpdG5QYjZ6MC11NGI2TkF2TzlhaE5XZFlkdDhaYkxxc2JtOV9GczB1SVZqdzN0RGVRYjdqUjVJOWVCcFZRVmVSRFk?oc=5",
-      "source_name": "GOV.UK",
-      "published_at": "2026-11-23T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.51,
       "location": {
         "city": "New York",
         "state": "NY",
@@ -1346,14 +1219,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 16,
-      "weighted_score": 65.85,
+      "deal_count": 13,
+      "weighted_score": 50.26,
       "latest_at": "2026-12-09T15:43:00.000Z",
-      "amount_usd_m_total": 5018,
+      "amount_usd_m_total": 4378,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 13
+          "count": 10
         },
         {
           "name": "Other",
@@ -1362,15 +1235,15 @@
       ],
       "top_vcs": [
         {
-          "name": "Felicis",
-          "count": 4
-        },
-        {
           "name": "Amplify Partners",
           "count": 3
         },
         {
           "name": "Altimeter Capital",
+          "count": 2
+        },
+        {
+          "name": "Andreessen Horowitz",
           "count": 2
         }
       ]
@@ -1381,14 +1254,14 @@
       "state": "CA",
       "lat": 37.7749,
       "lon": -122.4194,
-      "deal_count": 14,
-      "weighted_score": 46.89,
-      "latest_at": "2026-12-16T20:15:29.000Z",
+      "deal_count": 13,
+      "weighted_score": 44.78,
+      "latest_at": "2026-12-15T20:48:56.000Z",
       "amount_usd_m_total": 754,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 8
+          "count": 7
         },
         {
           "name": "Other",
@@ -1397,16 +1270,16 @@
       ],
       "top_vcs": [
         {
-          "name": "Benchmark",
-          "count": 3
-        },
-        {
           "name": "First Round Capital",
           "count": 3
         },
         {
           "name": "Human Capital",
           "count": 3
+        },
+        {
+          "name": "Benchmark",
+          "count": 2
         }
       ]
     },
@@ -1416,18 +1289,18 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 10,
-      "weighted_score": 41.17,
+      "deal_count": 9,
+      "weighted_score": 39.06,
       "latest_at": "2026-12-16T16:11:35.000Z",
       "amount_usd_m_total": 91243,
       "top_sectors": [
         {
-          "name": "AI & ML",
+          "name": "Other",
           "count": 5
         },
         {
-          "name": "Other",
-          "count": 5
+          "name": "AI & ML",
+          "count": 4
         }
       ],
       "top_vcs": [
@@ -1437,7 +1310,7 @@
         },
         {
           "name": "Lux Capital",
-          "count": 3
+          "count": 2
         },
         {
           "name": "Insight Partners",
@@ -1531,29 +1404,6 @@
       ]
     },
     {
-      "key": "Foster City,CA",
-      "city": "Foster City",
-      "state": "CA",
-      "lat": 37.5585,
-      "lon": -122.2711,
-      "deal_count": 1,
-      "weighted_score": 5.27,
-      "latest_at": "2026-12-02T08:00:00.000Z",
-      "amount_usd_m_total": 80,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Scale Venture Partners",
-          "count": 1
-        }
-      ]
-    },
-    {
       "key": "Seattle,WA",
       "city": "Seattle",
       "state": "WA",
@@ -1561,7 +1411,7 @@
       "lon": -122.3321,
       "deal_count": 1,
       "weighted_score": 4.85,
-      "latest_at": "2026-12-08T15:28:49.000Z",
+      "latest_at": "2026-12-08T08:00:00.000Z",
       "amount_usd_m_total": 30,
       "top_sectors": [
         {
@@ -1653,7 +1503,7 @@
       "lon": -71.0589,
       "deal_count": 1,
       "weighted_score": 3.81,
-      "latest_at": "2026-12-07T10:23:30.000Z",
+      "latest_at": "2026-12-07T08:00:00.000Z",
       "amount_usd_m_total": 100,
       "top_sectors": [
         {
