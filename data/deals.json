@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:57:33.903Z",
+  "generated_at": "2026-12-19T21:12:21.079Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,11 +9,11 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 47,
-    "total_deals": 47,
+    "scraped_deals": 50,
+    "total_deals": 50,
     "demo_mode": false,
-    "deals_with_coordinates": 47,
-    "runtime_ms": 4865,
+    "deals_with_coordinates": 50,
+    "runtime_ms": 5028,
     "note": "",
     "error_sample": []
   },
@@ -75,6 +75,50 @@
       "sector": "Other",
       "amount_usd_m": 113,
       "confidence": 0.61,
+      "location": {
+        "city": "Mountain View",
+        "state": "CA",
+        "lat": 37.3861,
+        "lon": -122.0839,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1925255621",
+      "vc_id": "lerer-hippeau",
+      "vc_name": "Lerer Hippeau",
+      "company": "Launchpoint",
+      "title": "Launchpoint Raises $45M Series A From Goodwater and GV to Automate Creator Marketing - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zUkN5bXhLUndYMGxZNV9UUG9Od2Fkc3VXSFhxYzJ2dDl4dVlOYXBOdlpTQ3BoZlo2NlZmTG5uelRBQWhaUm5rWjBEb0J0VkRJakZn?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-18T04:56:36.000Z",
+      "stage": "Series A",
+      "sector": "AI & ML",
+      "amount_usd_m": 45,
+      "confidence": 0.96,
+      "location": {
+        "city": "New York",
+        "state": "NY",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_677954045",
+      "vc_id": "gv",
+      "vc_name": "GV",
+      "company": "Launchpoint",
+      "title": "Launchpoint Raises $45M Series A From Goodwater and GV to Automate Creator Marketing - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zUkN5bXhLUndYMGxZNV9UUG9Od2Fkc3VXSFhxYzJ2dDl4dVlOYXBOdlpTQ3BoZlo2NlZmTG5uelRBQWhaUm5rWjBEb0J0VkRJakZn?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-18T04:56:36.000Z",
+      "stage": "Series A",
+      "sector": "AI & ML",
+      "amount_usd_m": 45,
+      "confidence": 0.96,
       "location": {
         "city": "Mountain View",
         "state": "CA",
@@ -371,28 +415,6 @@
       }
     },
     {
-      "id": "deal_1642832461",
-      "vc_id": "greycroft",
-      "vc_name": "Greycroft",
-      "company": "Unknown",
-      "title": "CyberFortress takes in $3 mln seed - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDh2bWcxSVZyYlV2NzFVanVFZUFfTEV4bS1mX0N0WUlyWUtUVjNKeG1EelRRMklXSjZtcklUMFBTcEFxQV9CcEN3aVBkU0t2OTItSVY1TEhJekwzSVVYRTF5LXZZMncxckN2dVhwVVhIV1J4bFlpcjJuSEEwRTEwaDFzYw?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-12-15T02:14:33.000Z",
-      "stage": "Growth",
-      "sector": "Other",
-      "amount_usd_m": 3,
-      "confidence": 0.76,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_2133158376",
       "vc_id": "intel-capital",
       "vc_name": "Intel Capital",
@@ -412,6 +434,28 @@
         "lon": -121.9552,
         "method": "vc_hq_fallback",
         "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1424622870",
+      "vc_id": "openview",
+      "vc_name": "OpenView",
+      "company": "Boston’s Trove",
+      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - The Tennessean",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEZfajAtbDB4Y3NlUklOWnJwaFBqbktNRjlKckZHSmZ3cmR3MW8xOHZhZldIX0Rnd3MySlUxMXgtZUcxZ0xrMzg2RkVPSzI2LTNZWHdrMl9RYUNKSG9QRFN5akFJNjgwSUt0dW9xR0FmUUNrZTh5RnVsU2xqc2tBcnVzRVVpYWRwYUNabW1yYUFLS1dtM1NlX2tpQm56SUU5dnB6MC1peU9fWmx1SVhmdDFlOXlJQ1NTR2IwZVdaTXRYTi1RODEwUTRFTWRRZjkzWElEMmF3?oc=5",
+      "source_name": "The Tennessean",
+      "published_at": "2026-12-09T16:49:17.000Z",
+      "stage": "Seed",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.88,
+      "location": {
+        "city": "Boston",
+        "state": "MA",
+        "lat": 42.3601,
+        "lon": -71.0589,
+        "method": "city_keyword",
+        "confidence": 0.68
       }
     },
     {
@@ -456,28 +500,6 @@
         "lon": -122.143,
         "method": "vc_hq_fallback",
         "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1938644042",
-      "vc_id": "openview",
-      "vc_name": "OpenView",
-      "company": "Boston’s Trove",
-      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - Detroit Free Press",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ3E0RDFweG8tcXJGS3pHckY0d2VmMnlHWWZhVEFGcWRHbU0xaS03UlRDYk5CY2NlUVZWZmxMVXJ4VnN3ZThNRlJKNnZWNFA0LUtKdTlzM3lsdHBXSF9BZ3JIVVVHT3BoOWx0T2I5RHdRRnBLcHVOM0xuQ1J2czUtU2wzUS1aRVBHT1YyTVltR2ZjYWVLcUFvQTRFM3RIellpaVNzcS1pUnJmSEhSdVFNTjdEcWRscnRjUFZwdjdhLTgzb3o0WTRyRUVhUU9lSHc?oc=5",
-      "source_name": "Detroit Free Press",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Seed",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.88,
-      "location": {
-        "city": "Detroit",
-        "state": "MI",
-        "lat": 42.3314,
-        "lon": -83.0458,
-        "method": "city_keyword",
-        "confidence": 0.68
       }
     },
     {
@@ -613,6 +635,28 @@
       }
     },
     {
+      "id": "deal_1785913966",
+      "vc_id": "general-catalyst",
+      "vc_name": "General Catalyst",
+      "company": "Unknown",
+      "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14) - Startuprad.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
+      "source_name": "Startuprad.io",
+      "published_at": "2026-12-07T10:20:31.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.51,
+      "location": {
+        "city": "Cambridge",
+        "state": "MA",
+        "lat": 42.3736,
+        "lon": -71.1097,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_2036207071",
       "vc_id": "nea",
       "vc_name": "New Enterprise Associates",
@@ -674,6 +718,28 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1464533404",
+      "vc_id": "lightspeed",
+      "vc_name": "Lightspeed Venture Partners",
+      "company": "KERNEL",
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet - AI Insider",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOUFocjgwRlpvdEZKWDBBMTFPWGwzUHozalVNNDI0dE45YmtkV09wcXhrMFp4MmJRcHF4Z2hwSnU1N0t3R3NUd3BhQk1PNFkzUnBPbUs2cmV5Qjc1VDNrZmc1dG43M0tEY0lyYVVfbkV4Tm9yY0h0VThNN0hrSWt5bWpwaDJaU0lIQVZrNzBSdC1yZDBibW5DakZQcHNhUjZMNE53VlotZ0N2dTZFS1JFV1NZRjAxOTJweWJPLTltQ0xjLTBDekhfWGNrRG51azZwNmZZYWQtOExXM0VQa2ZRMnR3UnA3WmdZeVBr?oc=5",
+      "source_name": "AI Insider",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "stage": "Series B",
+      "sector": "AI & ML",
+      "amount_usd_m": 60,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1060,14 +1126,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 11,
-      "weighted_score": 47.22,
+      "deal_count": 12,
+      "weighted_score": 51.96,
       "latest_at": "2026-12-16T12:37:19.000Z",
-      "amount_usd_m_total": 4493,
+      "amount_usd_m_total": 4553,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 10
+          "count": 11
         },
         {
           "name": "Other",
@@ -1096,17 +1162,17 @@
       "lat": 40.7128,
       "lon": -74.006,
       "deal_count": 7,
-      "weighted_score": 36.55,
-      "latest_at": "2026-12-16T16:11:35.000Z",
-      "amount_usd_m_total": 91523,
+      "weighted_score": 36.41,
+      "latest_at": "2026-12-18T04:56:36.000Z",
+      "amount_usd_m_total": 91565,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 4
+          "count": 5
         },
         {
           "name": "Other",
-          "count": 3
+          "count": 2
         }
       ],
       "top_vcs": [
@@ -1115,7 +1181,7 @@
           "count": 3
         },
         {
-          "name": "Greycroft",
+          "name": "Lerer Hippeau",
           "count": 1
         },
         {
@@ -1191,53 +1257,22 @@
       ]
     },
     {
-      "key": "Cambridge,MA",
-      "city": "Cambridge",
-      "state": "MA",
-      "lat": 42.3736,
-      "lon": -71.1097,
-      "deal_count": 2,
-      "weighted_score": 7.73,
-      "latest_at": "2026-12-17T08:00:00.000Z",
-      "amount_usd_m_total": 285,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "F-Prime Capital",
-          "count": 1
-        },
-        {
-          "name": "General Catalyst",
-          "count": 1
-        }
-      ]
-    },
-    {
       "key": "Mountain View,CA",
       "city": "Mountain View",
       "state": "CA",
       "lat": 37.3861,
       "lon": -122.0839,
-      "deal_count": 2,
-      "weighted_score": 7.55,
+      "deal_count": 3,
+      "weighted_score": 11.77,
       "latest_at": "2026-12-18T13:44:00.000Z",
-      "amount_usd_m_total": 133,
+      "amount_usd_m_total": 178,
       "top_sectors": [
         {
-          "name": "Other",
-          "count": 1
+          "name": "AI & ML",
+          "count": 2
         },
         {
-          "name": "AI & ML",
+          "name": "Other",
           "count": 1
         }
       ],
@@ -1247,7 +1282,69 @@
           "count": 1
         },
         {
+          "name": "GV",
+          "count": 1
+        },
+        {
           "name": "Gradient Ventures",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Cambridge,MA",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "deal_count": 3,
+      "weighted_score": 9.84,
+      "latest_at": "2026-12-17T08:00:00.000Z",
+      "amount_usd_m_total": 285,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 2
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "General Catalyst",
+          "count": 2
+        },
+        {
+          "name": "F-Prime Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Boston,MA",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 2,
+      "weighted_score": 6.49,
+      "latest_at": "2026-12-09T16:49:17.000Z",
+      "amount_usd_m_total": 100,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 2
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "OpenView",
+          "count": 1
+        },
+        {
+          "name": "Battery Ventures",
           "count": 1
         }
       ]
@@ -1317,29 +1414,6 @@
       "top_vcs": [
         {
           "name": "Voyager Capital",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Boston,MA",
-      "city": "Boston",
-      "state": "MA",
-      "lat": 42.3601,
-      "lon": -71.0589,
-      "deal_count": 1,
-      "weighted_score": 3.81,
-      "latest_at": "2026-12-07T08:00:00.000Z",
-      "amount_usd_m_total": 100,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Battery Ventures",
           "count": 1
         }
       ]
@@ -1432,29 +1506,6 @@
       "top_vcs": [
         {
           "name": "Matrix Partners",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Detroit,MI",
-      "city": "Detroit",
-      "state": "MI",
-      "lat": 42.3314,
-      "lon": -83.0458,
-      "deal_count": 1,
-      "weighted_score": 2.68,
-      "latest_at": "2026-12-09T08:00:00.000Z",
-      "amount_usd_m_total": 0,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "OpenView",
           "count": 1
         }
       ]
