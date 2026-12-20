@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:51:39.629Z",
+  "generated_at": "2026-12-20T12:02:12.539Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -7,15 +7,64 @@
     "concurrency": 8
   },
   "meta": {
-    "requests_succeeded": 100,
-    "requests_failed": 0,
-    "scraped_deals": 53,
-    "total_deals": 53,
+    "requests_succeeded": 86,
+    "requests_failed": 14,
+    "scraped_deals": 48,
+    "total_deals": 48,
     "demo_mode": false,
-    "deals_with_coordinates": 53,
-    "runtime_ms": 4513,
+    "deals_with_coordinates": 48,
+    "runtime_ms": 4704,
     "note": "",
-    "error_sample": []
+    "error_sample": [
+      {
+        "vc": "andreessen-horowitz",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "general-catalyst",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "greylock",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "insight",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "ivp",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "battery",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "scale-vp",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "norwest",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "voyager",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "primary",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "social-capital",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "wing",
+        "error": "HTTP 429"
+      }
+    ]
   },
   "deals": [
     {
@@ -327,6 +376,28 @@
       }
     },
     {
+      "id": "deal_1317967550",
+      "vc_id": "mayfield",
+      "vc_name": "Mayfield",
+      "company": "Aurascape Unveils Zero Bypass AI Security Platform and",
+      "title": "Aurascape Unveils Zero Bypass AI Security Platform and Raises $55M Series B - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RSDV3QXoxU0tKSEczNXI4b1FSak8zbEJVaGhIM2hnTFp4d0ROV1dQUzNnZ2RDY3JwU1lEbHl6aVlkVnFKMG12X2l1c0Y2cUczRVU4?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-16T12:37:19.000Z",
+      "stage": "Series B",
+      "sector": "AI & ML",
+      "amount_usd_m": 55,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_104800947",
       "vc_id": "accel",
       "vc_name": "Accel",
@@ -437,6 +508,28 @@
       }
     },
     {
+      "id": "deal_1239042105",
+      "vc_id": "b-capital",
+      "vc_name": "B Capital Group",
+      "company": "Karman Industries",
+      "title": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-12T08:00:00.000Z",
+      "stage": "Series B",
+      "sector": "AI & ML",
+      "amount_usd_m": 320,
+      "confidence": 0.96,
+      "location": {
+        "city": "Los Angeles",
+        "state": "CA",
+        "lat": 34.0522,
+        "lon": -118.2437,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_2133158376",
       "vc_id": "intel-capital",
       "vc_name": "Intel Capital",
@@ -454,6 +547,28 @@
         "state": "CA",
         "lat": 37.3541,
         "lon": -121.9552,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_666727573",
+      "vc_id": "sapphire",
+      "vc_name": "Sapphire Ventures",
+      "company": "Unknown",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 3750,
+      "confidence": 0.71,
+      "location": {
+        "city": "Palo Alto",
+        "state": "CA",
+        "lat": 37.4419,
+        "lon": -122.143,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -478,6 +593,28 @@
         "lon": -71.0589,
         "method": "city_keyword",
         "confidence": 0.68
+      }
+    },
+    {
+      "id": "deal_1613334197",
+      "vc_id": "kleiner-perkins",
+      "vc_name": "Kleiner Perkins",
+      "company": "Unknown",
+      "title": "The venture boom has a barbell: Kleiner Perkins says 70% of the money goes to a handful of AI giants while seed is ‘actually not that crazy’ - Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjdCN29FekN1SExMWGJhR2V6MmxlaG5DVDNfVmtOTk9hVkVOcEJVT2NKaEZOZXpSU012VzQtYThIWG5UMVRsbjRqOGJub3JFcy1rSjlSS0hERVVpRll5Tnl2WGgwelZURzNKdWdfTFM3NWNWa1o3dkJLaF9nOUxGRlhaWVlIczgtUmNPMlEwb2NKS2VfNm1XUlJocmNaTkNGNzg3TW1ab1daODVTallfQzB3?oc=5",
+      "source_name": "Fortune",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.51,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
       }
     },
     {
@@ -569,50 +706,6 @@
       }
     },
     {
-      "id": "deal_1178963885",
-      "vc_id": "norwest",
-      "vc_name": "Norwest Venture Partners",
-      "company": "Unknown",
-      "title": "Norwest Venture Partners - Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns - The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVjhpdHNpQ1p2SFNxTG9ucHlaOG1kWDAydzJBZGpCR2JLZWU5dk1IR18xXzJ0Ti1LUVY5NzEtYnB6UkdMWnNxMHFvYklHUzBtRldtQkJfUGNUZlBGblZEblRsXzMzTm13S1p6VGZfdTd5T1gzeWNpZVRmUVZacmhNdUFZVjY3LURiVUVlZ2tWcVVqNHdyZ3F5SzlndUc2NW50UDlGNWZYN2RjQXlqNGxnQjIwRXJVTkZub3duLUxuUC1TMGl6c3hTNnFGNnRkdk5zODI0UUhWVVdieGFzMHZCMTZmQUw5M2UydHpmN3Fta1JINFJpSE9acHRKakJiZGFGdFE?oc=5",
-      "source_name": "The Economic Times",
-      "published_at": "2026-12-08T12:42:29.000Z",
-      "stage": "Unspecified",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.41,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_283751640",
-      "vc_id": "andreessen-horowitz",
-      "vc_name": "Andreessen Horowitz",
-      "company": "Concept",
-      "title": "Concept Raises $18 Million Led by Andreessen Horowitz to Build Company-Aligned AI Agents - Business Wire",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSUlSdlVyaGZCMzdIM3FNeWtsUnJ4SFpyVkZBdVZTOUZZNS1QRTF3UWpKOVVrUXNuNUVEdzBnNjhNUC1OTnBLS09OSUtmSnVCd040TDNzaUNfWGxZRi1UalVSOXlTZmJSc2RONjBlbGU1cmh2QlNkOC1QRExxdVhpbk9kU0I4QjNka283eGs2aXFxRDRrZVFxN0VoRmFuSjZYcHlHNXVyOTdzZmIzdVFZWmQ0Z0hlRWhKVV91WWtPNU0wcS1YTU5MWTVYTlBod2ZvLWR1WlB2dlNWZ3JfSm8zNw?oc=5",
-      "source_name": "Business Wire",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 18,
-      "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1942943392",
       "vc_id": "dcvc",
       "vc_name": "DCVC",
@@ -630,28 +723,6 @@
         "state": "CA",
         "lat": 37.4419,
         "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_811603860",
-      "vc_id": "voyager",
-      "vc_name": "Voyager Capital",
-      "company": "Advancing ag automation: Burro",
-      "title": "Advancing ag automation: Burro raises $30 million Series C round to scale tech - FeedNavigator.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19JbUNFREdjN0JBVkcwSVI0aGFPaURrV1NTY3Zpd2dMY09kZzktcnluWWRsTlVzT0ttU081T2o2b3o2LW4xVDBLVTF5bl92R0R0RjEwZ3hrVW5sMFZhSFc2VVM1ZVUzZGFQVDN4azlEa19URDdTaElYSVlEeEZrWjdpT2hVYnBjZXlXalp1QnBIUk85cUduTGNBU3BXYURNSnc0TmtGUjdGZw?oc=5",
-      "source_name": "FeedNavigator.com",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 30,
-      "confidence": 0.96,
-      "location": {
-        "city": "Seattle",
-        "state": "WA",
-        "lat": 47.6062,
-        "lon": -122.3321,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -679,9 +750,9 @@
       }
     },
     {
-      "id": "deal_1785913966",
-      "vc_id": "general-catalyst",
-      "vc_name": "General Catalyst",
+      "id": "deal_2024805735",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
       "company": "Unknown",
       "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14) - Startuprad.io",
       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
@@ -692,10 +763,10 @@
       "amount_usd_m": null,
       "confidence": 0.51,
       "location": {
-        "city": "Cambridge",
-        "state": "MA",
-        "lat": 42.3736,
-        "lon": -71.1097,
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -713,72 +784,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 100,
       "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1358271708",
-      "vc_id": "battery",
-      "vc_name": "Battery Ventures",
-      "company": "AI data startup Datology",
-      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-      "source_name": "Reuters",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 100,
-      "confidence": 0.81,
-      "location": {
-        "city": "Boston",
-        "state": "MA",
-        "lat": 42.3601,
-        "lon": -71.0589,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_568160244",
-      "vc_id": "coatue",
-      "vc_name": "Coatue",
-      "company": "Jeff Bezos-founded Blue Origin has",
-      "title": "Jeff Bezos-founded Blue Origin has secured more than $10 billion in its first external funding round, valuing the company at over $140 billion. The oversubscribed Series A round was led by Coatue and Bezos. Other investors include Accel, Fidelity Manageme - Instagram",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZzRQWEI2NHAyOUg0RWYteDZSOE5KMFVGTnctTjVNMkNPRnFvLW9fdE9CUnh3VGFzWnczUGFIUV9JTGJxU296clJmNlRDeUJkOVE?oc=5",
-      "source_name": "Instagram",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "stage": "Series A",
-      "sector": "Other",
-      "amount_usd_m": 10000,
-      "confidence": 0.86,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1007617196",
-      "vc_id": "andreessen-horowitz",
-      "vc_name": "Andreessen Horowitz",
-      "company": "Unknown",
-      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXhHX1VMekROaWhXUk1VdVo5aGRVY0gtUWhxT0h3MGNWdTBlQWx3S3k5V1IxQndSQXZidmljSG5kNDJrTXdyRHljSWtVMzlmdHkwbnM1MDlNUWpKNXN4TFZBbjhlU09fdWFvRm9BeFBKMms4T2Q5RkJtaXZUSm5DaUVmdVdRdi1aYUJMa1M3SGFuOUtSdUdvTGJfaldzSGR2ak1ZVS1jbldQbFNLOWtJZHFpZ2J4bDZtb1F5bEo2dlg0eThXVzFR?oc=5",
-      "source_name": "Bloomberg.com",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 50,
-      "confidence": 0.71,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -828,28 +833,6 @@
         "state": "CA",
         "lat": 37.453,
         "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1038393399",
-      "vc_id": "scale-vp",
-      "vc_name": "Scale Venture Partners",
-      "company": "Outset",
-      "title": "Outset raises $80M at $800M valuation to scale its AI customer interviewers - Crypto Briefing",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MMU14Nk9RTHpYYWtzd3d0UkNYbXFpeWtvLVJMZVBSUmpSM2FhLXJ0TzNVWVAxYkFhLTZwNS1adXFWeEhENjdVYVlsdDFrTGlPNDBBZ1ZtbWJoaG1GMFVmZi1lQkJlMVFzVFZtZG8waDluTnZwalhoM0ZkNUM?oc=5",
-      "source_name": "Crypto Briefing",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 80,
-      "confidence": 0.81,
-      "location": {
-        "city": "Foster City",
-        "state": "CA",
-        "lat": 37.5585,
-        "lon": -122.2711,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1009,50 +992,6 @@
       }
     },
     {
-      "id": "deal_1342611535",
-      "vc_id": "andreessen-horowitz",
-      "vc_name": "Andreessen Horowitz",
-      "company": "Linq",
-      "title": "Linq Raises $90M in New Funding Led by Andreessen Horowitz to Build the Infrastructure Platform for AI Agents - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUF0cjhkT0o1UEY1cWtnLUJXRUg5TXNVYlBJOEo5azdXT1pLMnNsdWVHc3liUkFEWVRPdHAxRUNOMXc0TGNGUWwxaXp2a0stZGlhUWpNRHctWjEtODV5R2ljdEIwYlp4MWFiY19JbGNIT044eGl6Z19aaGNCaEM2TEdtT0JOaGxzUWk3ZlZvMndrT1pRU3g2a1NoYmpSQ1RORk12NTFJTDZTMVBoN1pIdktmVmxuaW5OczhSNDREUVozd2p5bTNldTZURUFkcGxkOUZQVVB3UXNvN0dqQ2RF?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 90,
-      "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1843126115",
-      "vc_id": "general-catalyst",
-      "vc_name": "General Catalyst",
-      "company": "Unknown",
-      "title": "General Catalyst backs 17-year-old Austrian's quant trading startup - Tech.eu",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVdPTU9jcWF6OC1uajdENXNuLWNSdHpoeDlDbzViQmRkZkIwY01wUThud05sNWVyNmZrQ2pjUlJkSU15blJzVWk0cGl2MHZIdXl1RGF1c25BMzc5UFlLc291bEEzQkxNaW53NE5rckF5OVc4ZmpzZTE0TGM0T1YzRnpUcGh1bW1TR1N1SlE1RXdYbmctenh5RlhB?oc=5",
-      "source_name": "Tech.eu",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.41,
-      "location": {
-        "city": "Cambridge",
-        "state": "MA",
-        "lat": 42.3736,
-        "lon": -71.1097,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_27191806",
       "vc_id": "human-capital",
       "vc_name": "Human Capital",
@@ -1192,23 +1131,19 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 11,
-      "weighted_score": 44.62,
-      "latest_at": "2026-12-09T08:00:00.000Z",
-      "amount_usd_m_total": 4438,
+      "deal_count": 10,
+      "weighted_score": 41.26,
+      "latest_at": "2026-12-16T12:37:19.000Z",
+      "amount_usd_m_total": 4335,
       "top_sectors": [
         {
           "name": "AI & ML",
           "count": 10
-        },
-        {
-          "name": "Other",
-          "count": 1
         }
       ],
       "top_vcs": [
         {
-          "name": "Andreessen Horowitz",
+          "name": "Altimeter Capital",
           "count": 3
         },
         {
@@ -1216,7 +1151,38 @@
           "count": 2
         },
         {
-          "name": "Altimeter Capital",
+          "name": "Felicis",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "key": "Palo Alto,CA",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lon": -122.143,
+      "deal_count": 9,
+      "weighted_score": 39.59,
+      "latest_at": "2026-12-16T05:47:06.000Z",
+      "amount_usd_m_total": 8073,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 9
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Sapphire Ventures",
+          "count": 4
+        },
+        {
+          "name": "Accel",
+          "count": 2
+        },
+        {
+          "name": "CRV",
           "count": 2
         }
       ]
@@ -1227,10 +1193,10 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 8,
-      "weighted_score": 40.53,
+      "deal_count": 7,
+      "weighted_score": 34.07,
       "latest_at": "2026-12-19T08:30:00.000Z",
-      "amount_usd_m_total": 91610,
+      "amount_usd_m_total": 81610,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1238,52 +1204,21 @@
         },
         {
           "name": "Other",
-          "count": 2
+          "count": 1
         }
       ],
       "top_vcs": [
-        {
-          "name": "Coatue",
-          "count": 3
-        },
         {
           "name": "Lerer Hippeau",
           "count": 2
         },
         {
+          "name": "Coatue",
+          "count": 2
+        },
+        {
           "name": "RRE Ventures",
           "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Palo Alto,CA",
-      "city": "Palo Alto",
-      "state": "CA",
-      "lat": 37.4419,
-      "lon": -122.143,
-      "deal_count": 8,
-      "weighted_score": 34.3,
-      "latest_at": "2026-12-16T05:47:06.000Z",
-      "amount_usd_m_total": 4323,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 8
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Sapphire Ventures",
-          "count": 3
-        },
-        {
-          "name": "Accel",
-          "count": 2
-        },
-        {
-          "name": "CRV",
-          "count": 2
         }
       ]
     },
@@ -1318,37 +1253,6 @@
         },
         {
           "name": "Root Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Boston,MA",
-      "city": "Boston",
-      "state": "MA",
-      "lat": 42.3601,
-      "lon": -71.0589,
-      "deal_count": 3,
-      "weighted_score": 11.86,
-      "latest_at": "2026-12-19T23:57:34.000Z",
-      "amount_usd_m_total": 200,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 3
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "MassMutual Ventures",
-          "count": 1
-        },
-        {
-          "name": "OpenView",
-          "count": 1
-        },
-        {
-          "name": "Battery Ventures",
           "count": 1
         }
       ]
@@ -1389,32 +1293,28 @@
       ]
     },
     {
-      "key": "Cambridge,MA",
-      "city": "Cambridge",
+      "key": "Boston,MA",
+      "city": "Boston",
       "state": "MA",
-      "lat": 42.3736,
-      "lon": -71.1097,
-      "deal_count": 3,
-      "weighted_score": 9.84,
-      "latest_at": "2026-12-17T08:00:00.000Z",
-      "amount_usd_m_total": 285,
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 2,
+      "weighted_score": 8.04,
+      "latest_at": "2026-12-19T23:57:34.000Z",
+      "amount_usd_m_total": 100,
       "top_sectors": [
         {
           "name": "AI & ML",
           "count": 2
-        },
-        {
-          "name": "Other",
-          "count": 1
         }
       ],
       "top_vcs": [
         {
-          "name": "General Catalyst",
-          "count": 2
+          "name": "MassMutual Ventures",
+          "count": 1
         },
         {
-          "name": "F-Prime Capital",
+          "name": "OpenView",
           "count": 1
         }
       ]
@@ -1493,15 +1393,15 @@
       ]
     },
     {
-      "key": "Seattle,WA",
-      "city": "Seattle",
-      "state": "WA",
-      "lat": 47.6062,
-      "lon": -122.3321,
+      "key": "Cambridge,MA",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lon": -71.1097,
       "deal_count": 1,
-      "weighted_score": 4.85,
-      "latest_at": "2026-12-08T08:00:00.000Z",
-      "amount_usd_m_total": 30,
+      "weighted_score": 5.72,
+      "latest_at": "2026-12-17T08:00:00.000Z",
+      "amount_usd_m_total": 285,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1510,21 +1410,21 @@
       ],
       "top_vcs": [
         {
-          "name": "Voyager Capital",
+          "name": "F-Prime Capital",
           "count": 1
         }
       ]
     },
     {
-      "key": "Foster City,CA",
-      "city": "Foster City",
+      "key": "Los Angeles,CA",
+      "city": "Los Angeles",
       "state": "CA",
-      "lat": 37.5585,
-      "lon": -122.2711,
+      "lat": 34.0522,
+      "lon": -118.2437,
       "deal_count": 1,
-      "weighted_score": 3.72,
-      "latest_at": "2026-12-02T08:00:00.000Z",
-      "amount_usd_m_total": 80,
+      "weighted_score": 5.47,
+      "latest_at": "2026-12-12T08:00:00.000Z",
+      "amount_usd_m_total": 320,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1533,7 +1433,7 @@
       ],
       "top_vcs": [
         {
-          "name": "Scale Venture Partners",
+          "name": "B Capital Group",
           "count": 1
         }
       ]
