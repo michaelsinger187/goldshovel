@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:29:54.566Z",
+  "generated_at": "2026-12-21T05:27:00.885Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -7,15 +7,28 @@
     "concurrency": 8
   },
   "meta": {
-    "requests_succeeded": 100,
-    "requests_failed": 0,
-    "scraped_deals": 59,
-    "total_deals": 59,
+    "requests_succeeded": 97,
+    "requests_failed": 3,
+    "scraped_deals": 55,
+    "total_deals": 55,
     "demo_mode": false,
-    "deals_with_coordinates": 59,
-    "runtime_ms": 4253,
+    "deals_with_coordinates": 55,
+    "runtime_ms": 4238,
     "note": "",
-    "error_sample": []
+    "error_sample": [
+      {
+        "vc": "b-capital",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "jpmorgan",
+        "error": "HTTP 429"
+      },
+      {
+        "vc": "cota",
+        "error": "HTTP 429"
+      }
+    ]
   },
   "deals": [
     {
@@ -415,28 +428,6 @@
       }
     },
     {
-      "id": "deal_1239042105",
-      "vc_id": "b-capital",
-      "vc_name": "B Capital Group",
-      "company": "Karman Industries",
-      "title": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-12T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 320,
-      "confidence": 0.96,
-      "location": {
-        "city": "Los Angeles",
-        "state": "CA",
-        "lat": 34.0522,
-        "lon": -118.2437,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1010128137",
       "vc_id": "crosslink",
       "vc_name": "Crosslink Capital",
@@ -476,28 +467,6 @@
         "state": "CA",
         "lat": 37.3541,
         "lon": -121.9552,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_666727573",
-      "vc_id": "sapphire",
-      "vc_name": "Sapphire Ventures",
-      "company": "Unknown",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise - TechCrunch",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 3750,
-      "confidence": 0.71,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -855,35 +824,13 @@
       }
     },
     {
-      "id": "deal_568160244",
-      "vc_id": "coatue",
-      "vc_name": "Coatue",
-      "company": "Jeff Bezos-founded Blue Origin has",
-      "title": "Jeff Bezos-founded Blue Origin has secured more than $10 billion in its first external funding round, valuing the company at over $140 billion. The oversubscribed Series A round was led by Coatue and Bezos. Other investors include Accel, Fidelity Manageme - Instagram",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZzRQWEI2NHAyOUg0RWYteDZSOE5KMFVGTnctTjVNMkNPRnFvLW9fdE9CUnh3VGFzWnczUGFIUV9JTGJxU296clJmNlRDeUJkOVE?oc=5",
-      "source_name": "Instagram",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "stage": "Series A",
-      "sector": "Other",
-      "amount_usd_m": 10000,
-      "confidence": 0.86,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1007617196",
       "vc_id": "andreessen-horowitz",
       "vc_name": "Andreessen Horowitz",
       "company": "Unknown",
-      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg.com",
+      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXhHX1VMekROaWhXUk1VdVo5aGRVY0gtUWhxT0h3MGNWdTBlQWx3S3k5V1IxQndSQXZidmljSG5kNDJrTXdyRHljSWtVMzlmdHkwbnM1MDlNUWpKNXN4TFZBbjhlU09fdWFvRm9BeFBKMms4T2Q5RkJtaXZUSm5DaUVmdVdRdi1aYUJMa1M3SGFuOUtSdUdvTGJfaldzSGR2ak1ZVS1jbldQbFNLOWtJZHFpZ2J4bDZtb1F5bEo2dlg0eThXVzFR?oc=5",
-      "source_name": "Bloomberg.com",
+      "source_name": "Bloomberg",
       "published_at": "2026-12-03T08:00:00.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
@@ -982,28 +929,6 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_373964530",
-      "vc_id": "felicis",
-      "vc_name": "Felicis",
-      "company": "TerraFirma",
-      "title": "TerraFirma Raises $290M Series B to Expand Robotic Construction Operations - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGhsZ1U0eGNqeHF2VngtWF9GYnhEWGRWRGtaQ2RoQXlNVVVrbzFMeDdhR2tfMVZubzNudm5lSnR3bzdmMm9hejJSRDlEWkRNM0o4VTRhZHppcEFObUx2OVc4cXFoRW5VaGp0aWdSQURFd3dWSzBIb1pHMUhOWERWOFI4cnpWNmNWYjlkWTFGMElyQWxGb3c5VFdqa2p5VWZHbHNpdTk1NFdGN25BaE96Rw?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 290,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1324,14 +1249,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 14,
-      "weighted_score": 53.55,
+      "deal_count": 13,
+      "weighted_score": 48.12,
       "latest_at": "2026-12-16T12:37:19.000Z",
-      "amount_usd_m_total": 4493,
+      "amount_usd_m_total": 4203,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 13
+          "count": 12
         },
         {
           "name": "Other",
@@ -1359,23 +1284,23 @@
       "state": "CA",
       "lat": 37.4419,
       "lon": -122.143,
-      "deal_count": 10,
-      "weighted_score": 43.72,
+      "deal_count": 9,
+      "weighted_score": 38.44,
       "latest_at": "2026-12-16T05:47:06.000Z",
-      "amount_usd_m_total": 8087,
+      "amount_usd_m_total": 4337,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 10
+          "count": 9
         }
       ],
       "top_vcs": [
         {
-          "name": "Sapphire Ventures",
-          "count": 4
+          "name": "Accel",
+          "count": 3
         },
         {
-          "name": "Accel",
+          "name": "Sapphire Ventures",
           "count": 3
         },
         {
@@ -1390,10 +1315,10 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 8,
-      "weighted_score": 41.3,
+      "deal_count": 7,
+      "weighted_score": 34.84,
       "latest_at": "2026-12-19T08:30:00.000Z",
-      "amount_usd_m_total": 93065,
+      "amount_usd_m_total": 83065,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1401,16 +1326,16 @@
         },
         {
           "name": "Other",
-          "count": 2
+          "count": 1
         }
       ],
       "top_vcs": [
         {
-          "name": "Coatue",
-          "count": 3
+          "name": "Lux Capital",
+          "count": 2
         },
         {
-          "name": "Lux Capital",
+          "name": "Coatue",
           "count": 2
         },
         {
@@ -1612,29 +1537,6 @@
       "top_vcs": [
         {
           "name": "Upfront Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Los Angeles,CA",
-      "city": "Los Angeles",
-      "state": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "deal_count": 1,
-      "weighted_score": 5.47,
-      "latest_at": "2026-12-12T08:00:00.000Z",
-      "amount_usd_m_total": 320,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "B Capital Group",
           "count": 1
         }
       ]
