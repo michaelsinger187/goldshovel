@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:36:38.969Z",
+  "generated_at": "2026-12-25T22:47:27.185Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,11 +9,11 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 57,
-    "total_deals": 57,
+    "scraped_deals": 59,
+    "total_deals": 59,
     "demo_mode": false,
-    "deals_with_coordinates": 57,
-    "runtime_ms": 4192,
+    "deals_with_coordinates": 59,
+    "runtime_ms": 4480,
     "note": "",
     "error_sample": []
   },
@@ -190,6 +190,28 @@
         "state": "CA",
         "lat": 37.3861,
         "lon": -122.0839,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1223962359",
+      "vc_id": "f-prime",
+      "vc_name": "F-Prime Capital",
+      "company": "Unknown",
+      "title": "Fierce Biotech Fundraising Tracker '26: Airfield takes off with $285M; Terray pulls in $157M series C - Fierce Biotech",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+      "source_name": "Fierce Biotech",
+      "published_at": "2026-12-17T08:00:00.000Z",
+      "stage": "Series C",
+      "sector": "AI & ML",
+      "amount_usd_m": 285,
+      "confidence": 0.86,
+      "location": {
+        "city": "Cambridge",
+        "state": "MA",
+        "lat": 42.3736,
+        "lon": -71.1097,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -899,6 +921,28 @@
       }
     },
     {
+      "id": "deal_1562376766",
+      "vc_id": "felicis",
+      "vc_name": "Felicis",
+      "company": "Robotic Construction Firm TerraFirma",
+      "title": "Robotic Construction Firm TerraFirma Raises $290M Series B at $2.9B Valuation - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MTGZqS2dsdlRwTk5rNGg0aG1DcmNpdkNqcXR4NDZpM013SEkzbGRCSFVpaHJObmdQdVdQSFYzVE00WVpUdWcwalQ3THFWQ050QXIw?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "stage": "Series B",
+      "sector": "AI & ML",
+      "amount_usd_m": 290,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1602949598",
       "vc_id": "sapphire",
       "vc_name": "Sapphire Ventures",
@@ -1280,14 +1324,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 13,
-      "weighted_score": 56.15,
+      "deal_count": 14,
+      "weighted_score": 61.58,
       "latest_at": "2026-12-15T08:00:00.000Z",
-      "amount_usd_m_total": 17248,
+      "amount_usd_m_total": 17538,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 12
+          "count": 13
         },
         {
           "name": "Other",
@@ -1415,6 +1459,37 @@
       ]
     },
     {
+      "key": "Cambridge,MA",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "deal_count": 4,
+      "weighted_score": 14.35,
+      "latest_at": "2026-12-17T08:00:00.000Z",
+      "amount_usd_m_total": 785,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 3
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "General Catalyst",
+          "count": 3
+        },
+        {
+          "name": "F-Prime Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
       "key": "Mountain View,CA",
       "city": "Mountain View",
       "state": "CA",
@@ -1446,33 +1521,6 @@
         {
           "name": "GV",
           "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Cambridge,MA",
-      "city": "Cambridge",
-      "state": "MA",
-      "lat": 42.3736,
-      "lon": -71.1097,
-      "deal_count": 3,
-      "weighted_score": 8.63,
-      "latest_at": "2026-12-07T10:20:31.000Z",
-      "amount_usd_m_total": 500,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 2
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "General Catalyst",
-          "count": 3
         }
       ]
     },
