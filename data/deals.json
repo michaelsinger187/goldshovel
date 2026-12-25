@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:47:36.787Z",
+  "generated_at": "2026-12-25T05:51:49.201Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,11 +9,11 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 64,
-    "total_deals": 64,
+    "scraped_deals": 62,
+    "total_deals": 62,
     "demo_mode": false,
-    "deals_with_coordinates": 64,
-    "runtime_ms": 4612,
+    "deals_with_coordinates": 62,
+    "runtime_ms": 4101,
     "note": "",
     "error_sample": []
   },
@@ -36,6 +36,28 @@
         "state": "CA",
         "lat": 37.4419,
         "lon": -122.143,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1932192681",
+      "vc_id": "usv",
+      "vc_name": "Union Square Ventures",
+      "company": "Earendil, an AI Start-Up Built by Austrian Developers,",
+      "title": "Earendil, an AI Start-Up Built by Austrian Developers, Raises $25 Million - www.trendingtopics.eu",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5",
+      "source_name": "www.trendingtopics.eu",
+      "published_at": "2026-12-21T17:53:40.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 25,
+      "confidence": 0.81,
+      "location": {
+        "city": "New York",
+        "state": "NY",
+        "lat": 40.7128,
+        "lon": -74.006,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -437,28 +459,6 @@
       }
     },
     {
-      "id": "deal_1387887451",
-      "vc_id": "cisco",
-      "vc_name": "Cisco Investments",
-      "company": "NetBox Labs",
-      "title": "NetBox Labs Raises $85M+ With Cisco, Grafana, Comcast - shattered.io",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZmZ3aWgxTHc2TzhobUdxT1BkcUI0QjRGNTh1c1JZVkdwSzVmZko2SUVFZWJCODdmbGRSSTFJUVVWcUtvQ3d5bHN2U3FPMnlWR2xEcmNhTEpxbTBhdEhFSmVyVGRjY01zTVIwV0lwU2xpQktlTHhIY2ZiWUFLbzFneENhZjY3dnRtWGc?oc=5",
-      "source_name": "shattered.io",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 85,
-      "confidence": 0.81,
-      "location": {
-        "city": "San Jose",
-        "state": "CA",
-        "lat": 37.3382,
-        "lon": -121.8863,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_64765465",
       "vc_id": "initialized",
       "vc_name": "Initialized Capital",
@@ -591,50 +591,6 @@
       }
     },
     {
-      "id": "deal_291427041",
-      "vc_id": "openview",
-      "vc_name": "OpenView",
-      "company": "Boston’s Trove",
-      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - Kitsap Sun",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUNVaW1fX2N3S2d5a1M3UVRuQTBHUUZaUGMtRnp3M1RldlROMEFCb1gtRmhOV2M3Qjd5RVBGbnp2eFJDX0ZIdGJlOVp4V0hNMmJMTjFTWW90dTRCVWNEVm5PMUs2UWU2T2dIenFEck5nVUo3YWwzb0RPOUFUc2Jqdk9LUnkyd3ROakN3THRwdGphZ29kWmN0QzQyR3NUUHdHS3J6NmF5YWZlb28yV3k0WHU5U2hMbFhPSWk5WklMdmVCS0VFSWdKeHQ5ekllTXQyb0NYRw?oc=5",
-      "source_name": "Kitsap Sun",
-      "published_at": "2026-12-09T16:50:48.000Z",
-      "stage": "Seed",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.88,
-      "location": {
-        "city": "Boston",
-        "state": "MA",
-        "lat": 42.3601,
-        "lon": -71.0589,
-        "method": "city_keyword",
-        "confidence": 0.68
-      }
-    },
-    {
-      "id": "deal_1260202625",
-      "vc_id": "lightspeed",
-      "vc_name": "Lightspeed Venture Partners",
-      "company": "Mecka",
-      "title": "Mecka Raises $126 Million Series C Led by Lightspeed Venture Partners at $1.4 Billion Valuation: 6 outlets compared - NewsCord",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSTJ4VndtU3VqYk5pemNmVzBzaTlOSlJaWkxnU200N3lCcnh6ekRnT2JjMFpkTF9pVEJHU3hXc0NoRnpBNG8yeFJLbF82cnBRYnJlSzViN0ljeGpZSnQ4MkM5WGxQX0hpSzZMeWhuUUh5cndQRDkzVjFpQzNvUnBJcXpXWTdXMTRkRE0tQnlaUlNjelM4Q0FYY1g3ZUpOVVhXWkpWejRBUjJ2SWV2a3RoVmVpTVRhcHZZMkRvc2xxR1NHLVJpbjRhVjhsSUlGUUFyTXNOY3lpeW5Qa1JrNFdWUTlUVFhST3k4YkE?oc=5",
-      "source_name": "NewsCord",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Series C",
-      "sector": "AI & ML",
-      "amount_usd_m": 126,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1613334197",
       "vc_id": "kleiner-perkins",
       "vc_name": "Kleiner Perkins",
@@ -701,6 +657,28 @@
       }
     },
     {
+      "id": "deal_336907270",
+      "vc_id": "openview",
+      "vc_name": "OpenView",
+      "company": "Boston’s Trove",
+      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - The Detroit News",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjlzcmpsOWgzUFJ6SGdPYnBDS2lwdnMxcWI2TW1LYmpnTUhMY2c1SHJlS3VvT21aM3docjNZMVFhTTN4RDJvdXU1Wks4WkdMc29LSkd5SE04ZXg2LTZINHdfaTZLRnduWWlBQlZMUTBCVVM0RmlYeWhrN3h3NXZFczdDcVU2Q29pbkFPSEVwWWFrNGU0SWhjdE5UMk9CYUFJZEU4NWl3eGdZdFhWNmUyR1NLMk9ubFpLRHhNdTBOTHJZSEFYdlNGWmFxb0VWbmRRemtUcktjZw?oc=5",
+      "source_name": "The Detroit News",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "stage": "Seed",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.88,
+      "location": {
+        "city": "Detroit",
+        "state": "MI",
+        "lat": 42.3314,
+        "lon": -83.0458,
+        "method": "city_keyword",
+        "confidence": 0.68
+      }
+    },
+    {
       "id": "deal_1788940354",
       "vc_id": "sapphire",
       "vc_name": "Sapphire Ventures",
@@ -740,50 +718,6 @@
         "state": "CA",
         "lat": 37.4419,
         "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1735660377",
-      "vc_id": "slow",
-      "vc_name": "Slow Ventures",
-      "company": "Narrative",
-      "title": "Narrative Raises $30M to Modernize Risk and Compliance Across Regulated Businesses - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHp3N2R6VVNUTVhoQTJNbF9LMUxlT0ZUT2lZYTNQZC0zZURmdlFFdjdNQjRNNUdLc3dybUhDUmYxOWZ1ZnRySldjcF9aX0RkMElNLWFqRVNJNXB5clN6Sk1ETHhHNmVUYUFMOGVQV1FZVWdidWZ1aWJQMUg3d3MtbXI2Sy1DMXJIWTlYbUhseDlySFhrMW53MDRlWU8taTNZQlA4dmlZZXJUWEJ5UHVvcHVrcUpUc0ItV0NJ?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-09T07:28:17.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 30,
-      "confidence": 0.81,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1694972099",
-      "vc_id": "threshold",
-      "vc_name": "Threshold Ventures",
-      "company": "Narrative",
-      "title": "Narrative Raises $30M to Modernize Risk and Compliance Across Regulated Businesses - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHp3N2R6VVNUTVhoQTJNbF9LMUxlT0ZUT2lZYTNQZC0zZURmdlFFdjdNQjRNNUdLc3dybUhDUmYxOWZ1ZnRySldjcF9aX0RkMElNLWFqRVNJNXB5clN6Sk1ETHhHNmVUYUFMOGVQV1FZVWdidWZ1aWJQMUg3d3MtbXI2Sy1DMXJIWTlYbUhseDlySFhrMW53MDRlWU8taTNZQlA4dmlZZXJUWEJ5UHVvcHVrcUpUc0ItV0NJ?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-12-09T07:28:17.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 30,
-      "confidence": 0.81,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -943,6 +877,28 @@
       }
     },
     {
+      "id": "deal_1127733908",
+      "vc_id": "bcv",
+      "vc_name": "Bain Capital Ventures",
+      "company": "AI data startup Datology",
+      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 100,
+      "confidence": 0.81,
+      "location": {
+        "city": "Boston",
+        "state": "MA",
+        "lat": 42.3601,
+        "lon": -71.0589,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1657194601",
       "vc_id": "lux",
       "vc_name": "Lux Capital",
@@ -999,28 +955,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 3000,
       "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1007617196",
-      "vc_id": "andreessen-horowitz",
-      "vc_name": "Andreessen Horowitz",
-      "company": "Unknown",
-      "title": "Andreessen Horowitz Leads $50 Million Funding for AI Detection Startup Pangram - Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSXhHX1VMekROaWhXUk1VdVo5aGRVY0gtUWhxT0h3MGNWdTBlQWx3S3k5V1IxQndSQXZidmljSG5kNDJrTXdyRHljSWtVMzlmdHkwbnM1MDlNUWpKNXN4TFZBbjhlU09fdWFvRm9BeFBKMms4T2Q5RkJtaXZUSm5DaUVmdVdRdi1aYUJMa1M3SGFuOUtSdUdvTGJfaldzSGR2ak1ZVS1jbldQbFNLOWtJZHFpZ2J4bDZtb1F5bEo2dlg0eThXVzFR?oc=5",
-      "source_name": "Bloomberg.com",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 50,
-      "confidence": 0.71,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -1251,6 +1185,28 @@
       }
     },
     {
+      "id": "deal_354011557",
+      "vc_id": "khosla",
+      "vc_name": "Khosla Ventures",
+      "company": "Unknown",
+      "title": "Khosla Ventures files to raise more than $6B across three new funds - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQallwQXI2RHpPamxqSjVHYU4xdjlFUnpxVVNOQm9NOS1kalpuVGlUMGpXajNTMFVxNGMxcFZhRmtnXzF1TktLRTI4TXNVZ1RFSHVmcV9qODA2cDZNb280TkVhZlEyYXBaaUw4Ti0zdzA3Y0xRbW5lWDlGNE1FTFhlV01Va2JSeXJGdDVYeDNxTkU5S1hySDV1dXF5Mk02ZFQzTGY4?oc=5",
+      "source_name": "TechCrunch",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 6000,
+      "confidence": 0.71,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1078993424",
       "vc_id": "felicis",
       "vc_name": "Felicis",
@@ -1434,14 +1390,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 15,
-      "weighted_score": 60.58,
+      "deal_count": 14,
+      "weighted_score": 57.19,
       "latest_at": "2026-12-15T08:00:00.000Z",
-      "amount_usd_m_total": 7424,
+      "amount_usd_m_total": 13248,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 14
+          "count": 13
         },
         {
           "name": "Other",
@@ -1450,15 +1406,15 @@
       ],
       "top_vcs": [
         {
-          "name": "Andreessen Horowitz",
-          "count": 3
-        },
-        {
           "name": "Altimeter Capital",
           "count": 3
         },
         {
           "name": "TCV",
+          "count": 2
+        },
+        {
+          "name": "Andreessen Horowitz",
           "count": 2
         }
       ]
@@ -1499,19 +1455,54 @@
       ]
     },
     {
+      "key": "New York,NY",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "deal_count": 9,
+      "weighted_score": 42.38,
+      "latest_at": "2026-12-21T17:53:40.000Z",
+      "amount_usd_m_total": 83565,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 8
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Union Square Ventures",
+          "count": 2
+        },
+        {
+          "name": "Lerer Hippeau",
+          "count": 2
+        },
+        {
+          "name": "Coatue",
+          "count": 2
+        }
+      ]
+    },
+    {
       "key": "San Francisco,CA",
       "city": "San Francisco",
       "state": "CA",
       "lat": 37.7749,
       "lon": -122.4194,
-      "deal_count": 13,
-      "weighted_score": 41.97,
+      "deal_count": 11,
+      "weighted_score": 35.37,
       "latest_at": "2026-12-18T15:39:19.000Z",
-      "amount_usd_m_total": 492.7,
+      "amount_usd_m_total": 432.7,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 11
+          "count": 9
         },
         {
           "name": "Other",
@@ -1529,41 +1520,6 @@
         },
         {
           "name": "Prelude Ventures",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "key": "New York,NY",
-      "city": "New York",
-      "state": "NY",
-      "lat": 40.7128,
-      "lon": -74.006,
-      "deal_count": 8,
-      "weighted_score": 39.16,
-      "latest_at": "2026-12-19T08:30:00.000Z",
-      "amount_usd_m_total": 83540,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 7
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Lerer Hippeau",
-          "count": 2
-        },
-        {
-          "name": "Coatue",
-          "count": 2
-        },
-        {
-          "name": "Lux Capital",
           "count": 2
         }
       ]
@@ -1641,9 +1597,9 @@
       "lat": 42.3601,
       "lon": -71.0589,
       "deal_count": 2,
-      "weighted_score": 8.04,
+      "weighted_score": 9.18,
       "latest_at": "2026-12-19T23:57:34.000Z",
-      "amount_usd_m_total": 100,
+      "amount_usd_m_total": 200,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1656,7 +1612,7 @@
           "count": 1
         },
         {
-          "name": "OpenView",
+          "name": "Bain Capital Ventures",
           "count": 1
         }
       ]
@@ -1781,29 +1737,6 @@
       ]
     },
     {
-      "key": "San Jose,CA",
-      "city": "San Jose",
-      "state": "CA",
-      "lat": 37.3382,
-      "lon": -121.8863,
-      "deal_count": 1,
-      "weighted_score": 3.74,
-      "latest_at": "2026-12-15T08:00:00.000Z",
-      "amount_usd_m_total": 85,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Cisco Investments",
-          "count": 1
-        }
-      ]
-    },
-    {
       "key": "Foster City,CA",
       "city": "Foster City",
       "state": "CA",
@@ -1822,6 +1755,29 @@
       "top_vcs": [
         {
           "name": "Scale Venture Partners",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Detroit,MI",
+      "city": "Detroit",
+      "state": "MI",
+      "lat": 42.3314,
+      "lon": -83.0458,
+      "deal_count": 1,
+      "weighted_score": 2.68,
+      "latest_at": "2026-12-09T08:00:00.000Z",
+      "amount_usd_m_total": 0,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "OpenView",
           "count": 1
         }
       ]
