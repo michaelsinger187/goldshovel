@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:44:28.699Z",
+  "generated_at": "2026-12-26T12:53:23.267Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,15 +9,37 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 57,
-    "total_deals": 57,
+    "scraped_deals": 53,
+    "total_deals": 53,
     "demo_mode": false,
-    "deals_with_coordinates": 57,
-    "runtime_ms": 4500,
+    "deals_with_coordinates": 53,
+    "runtime_ms": 4049,
     "note": "",
     "error_sample": []
   },
   "deals": [
+    {
+      "id": "deal_924706150",
+      "vc_id": "accel",
+      "vc_name": "Accel",
+      "company": "Unknown",
+      "title": "Accel Launches $550M India Fund As Startup Funding Stays Weak - APAC Media",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbXRnVDJtc29nM25mdnlHQXNDdG5EMkdGNDFFMS1uVXFyUlNTRE9WUGhnOUpUeHhpd0xxUTVFanFIWnhKUWh1Vk5XRG9COEhtbGFLSUhYMzl4RzI3NGs0Ung4eVFvZkdHV3I4ZGswUlFsUWVDQlI3WTBjcXdaZWhmS0tqTlIxTmcwdTI4QVlKaHR4RlhFcXRWN0czRnluZGdSWjRQYXEzUnhLUmM?oc=5",
+      "source_name": "APAC Media",
+      "published_at": "2026-12-24T01:08:31.000Z",
+      "stage": "Unspecified",
+      "sector": "Other",
+      "amount_usd_m": 550,
+      "confidence": 0.61,
+      "location": {
+        "city": "Palo Alto",
+        "state": "CA",
+        "lat": 37.4419,
+        "lon": -122.143,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
     {
       "id": "deal_1409607233",
       "vc_id": "lerer-hippeau",
@@ -102,28 +124,6 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_677954045",
-      "vc_id": "gv",
-      "vc_name": "GV",
-      "company": "Launchpoint",
-      "title": "Launchpoint Raises $45M Series A From Goodwater and GV to Automate Creator Marketing - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zUkN5bXhLUndYMGxZNV9UUG9Od2Fkc3VXSFhxYzJ2dDl4dVlOYXBOdlpTQ3BoZlo2NlZmTG5uelRBQWhaUm5rWjBEb0J0VkRJakZn?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-18T04:56:36.000Z",
-      "stage": "Series A",
-      "sector": "AI & ML",
-      "amount_usd_m": 45,
-      "confidence": 0.96,
-      "location": {
-        "city": "Mountain View",
-        "state": "CA",
-        "lat": 37.3861,
-        "lon": -122.0839,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -217,28 +217,6 @@
       }
     },
     {
-      "id": "deal_197384707",
-      "vc_id": "lerer-hippeau",
-      "vc_name": "Lerer Hippeau",
-      "company": "Launchpoint",
-      "title": "Launchpoint Raises $45M To Sell Creator Videos By The View, Like A TV Ad Buy - Net Influencer",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW0wTHh2eG8xalhtVWRQVURkNkFqUzlGRkl1OGlzS0ZYV09IeVdFOTdqeHpqXzY3SjNEU0ZMS3c3YmJJQU9UUVJzOTlJQWoxR1I5SFB0X19pbVd6NHRVUjVISmFDZ2RLN25xMlJqUWhTb08xQzNKdFZyR1hhWlhVenpGb1BPV2Q1ZWxpdEx6N293UXg1bHpJ?oc=5",
-      "source_name": "Net Influencer",
-      "published_at": "2026-12-16T23:41:16.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 45,
-      "confidence": 0.81,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1636810139",
       "vc_id": "benchmark",
       "vc_name": "Benchmark",
@@ -256,28 +234,6 @@
         "state": "CA",
         "lat": 37.7749,
         "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_511768580",
-      "vc_id": "coatue",
-      "vc_name": "Coatue",
-      "company": "Corporate spending startup Ramp",
-      "title": "Corporate spending startup Ramp raises $3 billion at $78 billion valuation - Quartz",
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vRWk2WFVmMHQxVXdzeTNUcnFLb1IzYTFHNlE3LXFpb3BuREtudGdaRHk4TEU0R0t5cGsxLTNFNUk5Q1dBYUhuV0hXSmctVDQ3TUU1dVYtSEZVTEEwdEFGTkFkT0NTZXowbmxINGVDY1RNUjJaaUlqRVV0dw?oc=5",
-      "source_name": "Quartz",
-      "published_at": "2026-12-16T16:11:35.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 3000,
-      "confidence": 0.81,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -701,6 +657,28 @@
       }
     },
     {
+      "id": "deal_2037738635",
+      "vc_id": "norwest",
+      "vc_name": "Norwest Venture Partners",
+      "company": "Unknown",
+      "title": "Norwest Venture Partners - Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns - The Economic Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVjhpdHNpQ1p2SFNxTG9ucHlaOG1kWDAydzJBZGpCR2JLZWU5dk1IR18xXzJ0Ti1LUVY5NzEtYnB6UkdMWnNxMHFvYklHUzBtRldtQkJfUGNUZlBGblZEblRsXzMzTm13S1p6VGZfdTd5T1gzeWNpZVRmUVZacmhNdUFZVjY3LURiVUVlZ2tWcVVqNHdyZ3F5SzlndUc2NW50UDlGNWZYN2RjQXlqNGxnQjIwRXJVTkZub3duLUxuUC1TMGl6c3hTNnFGNnRkdk5zODI0UUhWVVdieGFzMHZCMTZmQUw5M2UydHpmN3Fta1JINFJpSE9acHRKakJiZGFGdFE?oc=5",
+      "source_name": "The Economic Times",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "Other",
+      "amount_usd_m": null,
+      "confidence": 0.41,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1942943392",
       "vc_id": "dcvc",
       "vc_name": "DCVC",
@@ -740,28 +718,6 @@
         "state": "WA",
         "lat": 47.6062,
         "lon": -122.3321,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_813865541",
-      "vc_id": "general-catalyst",
-      "vc_name": "General Catalyst",
-      "company": "Unknown",
-      "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14) - Startuprad.io",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
-      "source_name": "Startuprad.io",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.51,
-      "location": {
-        "city": "Cambridge",
-        "state": "MA",
-        "lat": 42.3736,
-        "lon": -71.1097,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -828,6 +784,28 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1127733908",
+      "vc_id": "bcv",
+      "vc_name": "Bain Capital Ventures",
+      "company": "AI data startup Datology",
+      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 100,
+      "confidence": 0.81,
+      "location": {
+        "city": "Boston",
+        "state": "MA",
+        "lat": 42.3601,
+        "lon": -71.0589,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1097,28 +1075,6 @@
       }
     },
     {
-      "id": "deal_422150112",
-      "vc_id": "general-catalyst",
-      "vc_name": "General Catalyst",
-      "company": "AI rollup startup Aries Global",
-      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst - TechCrunch",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVRczNhTmltRjZjbW41SUdLYjVHYURBWnoxeWJHYmZ1NjRGT2FUU3p5UXo5SG8wSElfWUpEWEh4dGlFeHN6Slp1ekxILXNQMjhMeEdLLURTZ0hoOTczZ0Y3QlF3ZFN5U05YUnN0Q0pieE9TckdIT2pkTGZTYXgwakY2aHcxdmJ3d3ZSaFBtOEl3c1ltR1l0cmVZNzc4MklTckNYRy1XN3ZFQVcxRk4yMkJpajREalZvLWZlTjNXZw?oc=5",
-      "source_name": "TechCrunch",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 500,
-      "confidence": 0.81,
-      "location": {
-        "city": "Cambridge",
-        "state": "MA",
-        "lat": 42.3736,
-        "lon": -71.1097,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1078993424",
       "vc_id": "felicis",
       "vc_name": "Felicis",
@@ -1227,50 +1183,6 @@
         "method": "city_keyword",
         "confidence": 0.68
       }
-    },
-    {
-      "id": "deal_1342611535",
-      "vc_id": "andreessen-horowitz",
-      "vc_name": "Andreessen Horowitz",
-      "company": "Linq",
-      "title": "Linq Raises $90M in New Funding Led by Andreessen Horowitz to Build the Infrastructure Platform for AI Agents - AI Insider",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUF0cjhkT0o1UEY1cWtnLUJXRUg5TXNVYlBJOEo5azdXT1pLMnNsdWVHc3liUkFEWVRPdHAxRUNOMXc0TGNGUWwxaXp2a0stZGlhUWpNRHctWjEtODV5R2ljdEIwYlp4MWFiY19JbGNIT044eGl6Z19aaGNCaEM2TEdtT0JOaGxzUWk3ZlZvMndrT1pRU3g2a1NoYmpSQ1RORk12NTFJTDZTMVBoN1pIdktmVmxuaW5OczhSNDREUVozd2p5bTNldTZURUFkcGxkOUZQVVB3UXNvN0dqQ2RF?oc=5",
-      "source_name": "AI Insider",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 90,
-      "confidence": 0.81,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1843126115",
-      "vc_id": "general-catalyst",
-      "vc_name": "General Catalyst",
-      "company": "Unknown",
-      "title": "General Catalyst backs 17-year-old Austrian's quant trading startup - Tech.eu",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLVdPTU9jcWF6OC1uajdENXNuLWNSdHpoeDlDbzViQmRkZkIwY01wUThud05sNWVyNmZrQ2pjUlJkSU15blJzVWk0cGl2MHZIdXl1RGF1c25BMzc5UFlLc291bEEzQkxNaW53NE5rckF5OVc4ZmpzZTE0TGM0T1YzRnpUcGh1bW1TR1N1SlE1RXdYbmctenh5RlhB?oc=5",
-      "source_name": "Tech.eu",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.41,
-      "location": {
-        "city": "Cambridge",
-        "state": "MA",
-        "lat": 42.3736,
-        "lon": -71.1097,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
     }
   ],
   "bubbles": [
@@ -1281,17 +1193,17 @@
       "lat": 37.453,
       "lon": -122.1817,
       "deal_count": 11,
-      "weighted_score": 50.03,
+      "weighted_score": 48.27,
       "latest_at": "2026-12-09T08:00:00.000Z",
-      "amount_usd_m_total": 17048,
+      "amount_usd_m_total": 16958,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 10
+          "count": 9
         },
         {
           "name": "Other",
-          "count": 1
+          "count": 2
         }
       ],
       "top_vcs": [
@@ -1300,47 +1212,47 @@
           "count": 2
         },
         {
-          "name": "Andreessen Horowitz",
+          "name": "Altimeter Capital",
           "count": 2
         },
         {
-          "name": "Altimeter Capital",
-          "count": 2
+          "name": "Kleiner Perkins",
+          "count": 1
         }
       ]
     },
     {
-      "key": "New York,NY",
-      "city": "New York",
-      "state": "NY",
-      "lat": 40.7128,
-      "lon": -74.006,
+      "key": "Palo Alto,CA",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lon": -122.143,
       "deal_count": 9,
-      "weighted_score": 45.96,
-      "latest_at": "2026-12-19T08:30:00.000Z",
-      "amount_usd_m_total": 93565,
+      "weighted_score": 43.06,
+      "latest_at": "2026-12-24T01:08:31.000Z",
+      "amount_usd_m_total": 5029,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 7
+          "count": 8
         },
         {
           "name": "Other",
-          "count": 2
+          "count": 1
         }
       ],
       "top_vcs": [
         {
-          "name": "Lerer Hippeau",
+          "name": "Sapphire Ventures",
+          "count": 4
+        },
+        {
+          "name": "Accel",
           "count": 3
         },
         {
-          "name": "Coatue",
-          "count": 3
-        },
-        {
-          "name": "Lux Capital",
-          "count": 2
+          "name": "DCVC",
+          "count": 1
         }
       ]
     },
@@ -1380,64 +1292,37 @@
       ]
     },
     {
-      "key": "Palo Alto,CA",
-      "city": "Palo Alto",
-      "state": "CA",
-      "lat": 37.4419,
-      "lon": -122.143,
-      "deal_count": 8,
-      "weighted_score": 38.71,
-      "latest_at": "2026-12-11T08:00:00.000Z",
-      "amount_usd_m_total": 4479,
+      "key": "New York,NY",
+      "city": "New York",
+      "state": "NY",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "deal_count": 7,
+      "weighted_score": 37.2,
+      "latest_at": "2026-12-19T08:30:00.000Z",
+      "amount_usd_m_total": 90520,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 8
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Sapphire Ventures",
-          "count": 4
-        },
-        {
-          "name": "Accel",
-          "count": 2
-        },
-        {
-          "name": "DCVC",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Cambridge,MA",
-      "city": "Cambridge",
-      "state": "MA",
-      "lat": 42.3736,
-      "lon": -71.1097,
-      "deal_count": 4,
-      "weighted_score": 14.35,
-      "latest_at": "2026-12-17T08:00:00.000Z",
-      "amount_usd_m_total": 785,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 3
+          "count": 5
         },
         {
           "name": "Other",
-          "count": 1
+          "count": 2
         }
       ],
       "top_vcs": [
         {
-          "name": "General Catalyst",
-          "count": 3
+          "name": "Lerer Hippeau",
+          "count": 2
         },
         {
-          "name": "F-Prime Capital",
-          "count": 1
+          "name": "Coatue",
+          "count": 2
+        },
+        {
+          "name": "Lux Capital",
+          "count": 2
         }
       ]
     },
@@ -1447,14 +1332,14 @@
       "state": "CA",
       "lat": 37.3861,
       "lon": -122.0839,
-      "deal_count": 4,
-      "weighted_score": 13.79,
+      "deal_count": 3,
+      "weighted_score": 9.56,
       "latest_at": "2026-12-18T13:44:00.000Z",
-      "amount_usd_m_total": 251.5,
+      "amount_usd_m_total": 206.5,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 3
+          "count": 2
         },
         {
           "name": "Other",
@@ -1468,10 +1353,6 @@
         },
         {
           "name": "CapitalG",
-          "count": 1
-        },
-        {
-          "name": "GV",
           "count": 1
         }
       ]
@@ -1527,6 +1408,29 @@
       ]
     },
     {
+      "key": "Cambridge,MA",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "deal_count": 1,
+      "weighted_score": 5.72,
+      "latest_at": "2026-12-17T08:00:00.000Z",
+      "amount_usd_m_total": 285,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "F-Prime Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
       "key": "Los Angeles,CA",
       "city": "Los Angeles",
       "state": "CA",
@@ -1568,6 +1472,29 @@
       "top_vcs": [
         {
           "name": "Voyager Capital",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Boston,MA",
+      "city": "Boston",
+      "state": "MA",
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 1,
+      "weighted_score": 3.81,
+      "latest_at": "2026-12-07T08:00:00.000Z",
+      "amount_usd_m_total": 100,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Bain Capital Ventures",
           "count": 1
         }
       ]
