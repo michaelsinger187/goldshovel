@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:53:23.267Z",
+  "generated_at": "2026-12-26T21:43:15.114Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,11 +9,11 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 53,
-    "total_deals": 53,
+    "scraped_deals": 52,
+    "total_deals": 52,
     "demo_mode": false,
-    "deals_with_coordinates": 53,
-    "runtime_ms": 4049,
+    "deals_with_coordinates": 52,
+    "runtime_ms": 4708,
     "note": "",
     "error_sample": []
   },
@@ -36,6 +36,72 @@
         "state": "CA",
         "lat": 37.4419,
         "lon": -122.143,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_731825322",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
+      "company": "Baseten",
+      "title": "Baseten Raises $3 Billion Series G at $30 Billion Valuation as AI Inference Demand Surges - NewsBreak: Local News & Alerts",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMVRfQmxjRE9jT1BpT1EtZnJqR0lsbG9NQTJRSXhuRUhncjZuR0lnMnBVaHlZQS15V1UxZ3hJTFhfeXNmOTJHRGJVTGRBWHQ3Ti1YRjI5ZFltYXVId0FQamxkZmJkczlzNmdjU3hWcU1hLW56aGhoeUp6TmxlUHdzVG82YmsyRjBXT1lOR04ycDBjcG9vdzIzUlVEdnJDWFk5ZWFHWjZldGlRRjRudXd4SGVzREp0dEdaV1llWFJLdE5lOEdKV0UxaGpUMkNnblNuYkpLck1pUjdqbjg0OF93LUZvVHRudw?oc=5",
+      "source_name": "NewsBreak: Local News & Alerts",
+      "published_at": "2026-12-23T23:30:45.000Z",
+      "stage": "Series D+",
+      "sector": "AI & ML",
+      "amount_usd_m": 3000,
+      "confidence": 0.96,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1049467687",
+      "vc_id": "ribbit",
+      "vc_name": "Ribbit Capital",
+      "company": "Sterling",
+      "title": "Sterling raises $30M to let AI agents run investors’ portfolios - The Next Web",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZE53LVlQVURnZ09SVlhqaGZPcllvc1FUVDdXYnFKeHh1dXVCOWs4X2ZHLUh3WlI1ZE5PcnNJcVZRLVZSbWtvNWROOEVtdGN3d05yZjltQ0R1c1dpRkZicHZmODZqSEJadzBRZTdxbVRHVDZLcUk5N0d5T0lxYmxLemN3?oc=5",
+      "source_name": "The Next Web",
+      "published_at": "2026-12-21T22:07:14.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 30,
+      "confidence": 0.81,
+      "location": {
+        "city": "Palo Alto",
+        "state": "CA",
+        "lat": 37.4419,
+        "lon": -122.143,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1932192681",
+      "vc_id": "usv",
+      "vc_name": "Union Square Ventures",
+      "company": "Earendil, an AI Start-Up Built by Austrian Developers,",
+      "title": "Earendil, an AI Start-Up Built by Austrian Developers, Raises $25 Million - www.trendingtopics.eu",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lcTl2OVoxQTFJOGFwUnhsTHA1Y1hJNkRZQWt2d0xsUlRjR2QxR0FtcmRMbTd4empiMGpBbkQ5TUI4bVJORDkyN0QwaVlGMUsyTVp0Vkp4WVZDLVN0OWFMeEZZVmJwa2I0dUNoRjdJb2hrelRR?oc=5",
+      "source_name": "www.trendingtopics.eu",
+      "published_at": "2026-12-21T17:53:40.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 25,
+      "confidence": 0.81,
+      "location": {
+        "city": "New York",
+        "state": "NY",
+        "lat": 40.7128,
+        "lon": -74.006,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -102,28 +168,6 @@
         "state": "CA",
         "lat": 37.3861,
         "lon": -122.0839,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1925255621",
-      "vc_id": "lerer-hippeau",
-      "vc_name": "Lerer Hippeau",
-      "company": "Launchpoint",
-      "title": "Launchpoint Raises $45M Series A From Goodwater and GV to Automate Creator Marketing - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zUkN5bXhLUndYMGxZNV9UUG9Od2Fkc3VXSFhxYzJ2dDl4dVlOYXBOdlpTQ3BoZlo2NlZmTG5uelRBQWhaUm5rWjBEb0J0VkRJakZn?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-18T04:56:36.000Z",
-      "stage": "Series A",
-      "sector": "AI & ML",
-      "amount_usd_m": 45,
-      "confidence": 0.96,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -261,50 +305,6 @@
       }
     },
     {
-      "id": "deal_1870603857",
-      "vc_id": "lux",
-      "vc_name": "Lux Capital",
-      "company": "Physical Intelligence",
-      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5",
-      "source_name": "Reuters",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 1500,
-      "confidence": 0.81,
-      "location": {
-        "city": "New York",
-        "state": "NY",
-        "lat": 40.7128,
-        "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1547765623",
-      "vc_id": "upfront",
-      "vc_name": "Upfront Ventures",
-      "company": "MTech InsureTech venture fund",
-      "title": "MTech InsureTech venture fund raises $75 mln in initial close - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOV9BNGVxR1RGaXNZWllwczZaV2FSUUFsSWlnVDB0a3FJbTlxMklYVzdBY3BuQXF6RjlXaV9XdFlHS0NKSl9WQW83ZWNDcThhRFQ1b1JUX2xkMlJPUWVSdGNBLTRWOW84a3prVG1XbUJzdmN3RVhzN1ZNb3hHM0hUYzAyRWduWS1YR2N5dzltdWN3cnZzY1pITVI4RG12dUhWX1R4STJRNA?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-12-15T18:19:38.000Z",
-      "stage": "Growth",
-      "sector": "AI & ML",
-      "amount_usd_m": 75,
-      "confidence": 0.96,
-      "location": {
-        "city": "Santa Monica",
-        "state": "CA",
-        "lat": 34.0195,
-        "lon": -118.4912,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_13728973",
       "vc_id": "first-round",
       "vc_name": "First Round Capital",
@@ -322,6 +322,28 @@
         "state": "CA",
         "lat": 37.7749,
         "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1161480901",
+      "vc_id": "redpoint",
+      "vc_name": "Redpoint Ventures",
+      "company": "Unknown",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million - CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yd0tDd2VUVERKd0VOYVpqNTlfZjFUS0xIbTRHTnhxU2szQnRNU01NV3hRS3dWc2VqdlFsald4VUdocUlCeFdrdU42cHVjQUFtV1FhRWRYNkZETS0weE1BcHVaWkRZdnEzRGhTU184Nl_SAXZBVV95cUxNQjNYcnJMS01NLXZsVEgxT295QlpyY3o5Y2I4cllZZmFja3VoSVUyTWs0ZHpqd0lHcm1CSW5qOW9xbzBia3dvSzNvS0ozYUVsQldEajZUMU9QY2M0WklhUkZyNFVhZGdjdzhlR09STUNZRUJhUlF3?oc=5",
+      "source_name": "CNBC",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 200,
+      "confidence": 0.71,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -393,28 +415,6 @@
       }
     },
     {
-      "id": "deal_1927098971",
-      "vc_id": "sapphire",
-      "vc_name": "Sapphire Ventures",
-      "company": "Finance AI Platform Rogo",
-      "title": "Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRi1CUHRYUnpBRDdMX0cyU3MtMUNNSU9ISVEtejBxTDZTSXN4Q1RTc29nb1doa0xDeTdnaWFCMHVWM3Vxa2x5dHNLZl80amxTcXpF?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "stage": "Series D+",
-      "sector": "AI & ML",
-      "amount_usd_m": 400,
-      "confidence": 0.96,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_601678527",
       "vc_id": "prelude",
       "vc_name": "Prelude Ventures",
@@ -456,6 +456,28 @@
         "lon": -121.9552,
         "method": "vc_hq_fallback",
         "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1170278214",
+      "vc_id": "openview",
+      "vc_name": "OpenView",
+      "company": "Boston’s Trove",
+      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - Savannah Morning News",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUctUjZJcHJqWS1YWDNhM3lLcWx1THFXLVcyQ3lCOTNjOFY5RmI3aTZ0WW5OaS1aVkt4eFN0OVAxTHJ1TUp2T01FSHdTQ0J1UWNVaFhheUdtVUhyUFJ4b2dqNjBoSXVJSUg3c3dqX0Y4U09XWVdLN1FFZlNrdG9LcGVrMG5rZ3o5bXJyOHhXeURVeUU4S1pQQkdvUzg2VDlqSlhhOXhIQmF4ejRobWMzRjR6QnE1eHFNZ0NCNm82Z3hzeUJ0WjMtcVRBdmVhaXZObDlfWVFtSQ?oc=5",
+      "source_name": "Savannah Morning News",
+      "published_at": "2026-12-09T16:39:49.000Z",
+      "stage": "Seed",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.88,
+      "location": {
+        "city": "Boston",
+        "state": "MA",
+        "lat": 42.3601,
+        "lon": -71.0589,
+        "method": "city_keyword",
+        "confidence": 0.68
       }
     },
     {
@@ -520,72 +542,6 @@
         "state": "CA",
         "lat": 37.453,
         "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_336907270",
-      "vc_id": "openview",
-      "vc_name": "OpenView",
-      "company": "Boston’s Trove",
-      "title": "Boston’s Trove Raises Angel Round to Help Professionals Get Found for Their Best Work - The Detroit News",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjlzcmpsOWgzUFJ6SGdPYnBDS2lwdnMxcWI2TW1LYmpnTUhMY2c1SHJlS3VvT21aM3docjNZMVFhTTN4RDJvdXU1Wks4WkdMc29LSkd5SE04ZXg2LTZINHdfaTZLRnduWWlBQlZMUTBCVVM0RmlYeWhrN3h3NXZFczdDcVU2Q29pbkFPSEVwWWFrNGU0SWhjdE5UMk9CYUFJZEU4NWl3eGdZdFhWNmUyR1NLMk9ubFpLRHhNdTBOTHJZSEFYdlNGWmFxb0VWbmRRemtUcktjZw?oc=5",
-      "source_name": "The Detroit News",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Seed",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.88,
-      "location": {
-        "city": "Detroit",
-        "state": "MI",
-        "lat": 42.3314,
-        "lon": -83.0458,
-        "method": "city_keyword",
-        "confidence": 0.68
-      }
-    },
-    {
-      "id": "deal_1788940354",
-      "vc_id": "sapphire",
-      "vc_name": "Sapphire Ventures",
-      "company": "Exclusive: Exa, the search engine built for AI agents,",
-      "title": "Exclusive: Exa, the search engine built for AI agents, raises $500 million Series D - Fortune",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDhpdWFDOXd0ajBpR2Z0cHo3TXhJRmFvNjA4eS1tbHl2VllqS19EMXFpZlNhdTFwY3E0WW9WQWI1VXJmaHNTMXVtLXV1SnV3aTNVQ1VYSVFHRXZpaWR2eEVhajZFRDE5QjV6QnY1dklualA0T2ExX2RFY0hOaEJfOUVmbTdfeFdOMjNDRWJhdDZoY1M1eXRGR05uSXZjNEtwSnlsNHlHMUVjc1E?oc=5",
-      "source_name": "Fortune",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Series D+",
-      "sector": "AI & ML",
-      "amount_usd_m": 500,
-      "confidence": 0.96,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_2057914186",
-      "vc_id": "sapphire",
-      "vc_name": "Sapphire Ventures",
-      "company": "Exa",
-      "title": "Exa raises $500M Series D at $7B valuation, led by Menlo Ventures - Crypto Briefing",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQjYwcFBtUktPaTZUTnNKeXR1ZVlGbkRSQnZfX1JCUFhyeG4zMno2UU1IZDYxaThLQnR4QUFMOE82LXBsVFRoZW9qTmtzUmhYVzlZM0R2eTExblpwVFdPYnBvaXV5cmNWR3IydmRtdWtzV2c?oc=5",
-      "source_name": "Crypto Briefing",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Series D+",
-      "sector": "AI & ML",
-      "amount_usd_m": 500,
-      "confidence": 0.96,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -723,6 +679,28 @@
       }
     },
     {
+      "id": "deal_813865541",
+      "vc_id": "general-catalyst",
+      "vc_name": "General Catalyst",
+      "company": "Unknown",
+      "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14) - Startuprad.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
+      "source_name": "Startuprad.io",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.51,
+      "location": {
+        "city": "Cambridge",
+        "state": "MA",
+        "lat": 42.3736,
+        "lon": -71.1097,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1130900659",
       "vc_id": "khosla",
       "vc_name": "Khosla Ventures",
@@ -811,6 +789,28 @@
       }
     },
     {
+      "id": "deal_1298113136",
+      "vc_id": "altimeter",
+      "vc_name": "Altimeter Capital",
+      "company": "Unknown",
+      "title": "Parloa Valuation, Funding & Founders — Berlin AI Agent Unicorn (Atlas #14) - Startuprad.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0dKbHBuSXk4ZUJyT0Q2Nk9OUXBybVJpY0ZaV0tLRlphRlBiQ1JCUlcyVnNPZzIxY1luUTBJYWZIRjZsSUVyeFI3SnBLMDhCVElIODZiWTFqX3VhUTA4SHd3WGhUSWt4UWdwZmRwWnNTRUxsZS1xdjFUY0EwOUJxcEVXSFNvX3d6UFNlWEFYZw?oc=5",
+      "source_name": "Startuprad.io",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.51,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1657194601",
       "vc_id": "lux",
       "vc_name": "Lux Capital",
@@ -877,23 +877,23 @@
       }
     },
     {
-      "id": "deal_1602949598",
-      "vc_id": "sapphire",
-      "vc_name": "Sapphire Ventures",
-      "company": "Inference startup Baseten",
-      "title": "Inference startup Baseten raises $3B at $30B valuation - TechCrunch",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5",
-      "source_name": "TechCrunch",
+      "id": "deal_1562376766",
+      "vc_id": "felicis",
+      "vc_name": "Felicis",
+      "company": "Robotic Construction Firm TerraFirma",
+      "title": "Robotic Construction Firm TerraFirma Raises $290M Series B at $2.9B Valuation - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MTGZqS2dsdlRwTk5rNGg0aG1DcmNpdkNqcXR4NDZpM013SEkzbGRCSFVpaHJObmdQdVdQSFYzVE00WVpUdWcwalQ3THFWQ050QXIw?oc=5",
+      "source_name": "Wowtale",
       "published_at": "2026-12-03T08:00:00.000Z",
-      "stage": "Unspecified",
+      "stage": "Series B",
       "sector": "AI & ML",
-      "amount_usd_m": 3000,
-      "confidence": 0.81,
+      "amount_usd_m": 290,
+      "confidence": 0.96,
       "location": {
-        "city": "Palo Alto",
+        "city": "Menlo Park",
         "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
+        "lat": 37.453,
+        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -982,28 +982,6 @@
         "state": "CA",
         "lat": 37.7749,
         "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_703121783",
-      "vc_id": "qualcomm",
-      "vc_name": "Qualcomm Ventures",
-      "company": "Tacit",
-      "title": "Tacit Raises $93.5M From Samsung NEXT, Arm and Qualcomm for Silent-Speech Headphones - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IbEVHdnhnd0V6YWdFblh6WmpDT0dXdTBXUTFXTEY3cW9MLWtROVo0OTM2UjVMM2t3UHVNZTh2OXR3elhIb2dTRk1vdG1zaFQ1Wl9J?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 93.5,
-      "confidence": 0.81,
-      "location": {
-        "city": "San Diego",
-        "state": "CA",
-        "lat": 32.7157,
-        "lon": -117.1611,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1192,14 +1170,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 11,
-      "weighted_score": 48.27,
-      "latest_at": "2026-12-09T08:00:00.000Z",
-      "amount_usd_m_total": 16958,
+      "deal_count": 15,
+      "weighted_score": 67.05,
+      "latest_at": "2026-12-23T23:30:45.000Z",
+      "amount_usd_m_total": 20448,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 9
+          "count": 13
         },
         {
           "name": "Other",
@@ -1207,52 +1185,17 @@
         }
       ],
       "top_vcs": [
+        {
+          "name": "Altimeter Capital",
+          "count": 4
+        },
         {
           "name": "TCV",
           "count": 2
         },
         {
-          "name": "Altimeter Capital",
+          "name": "Felicis",
           "count": 2
-        },
-        {
-          "name": "Kleiner Perkins",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Palo Alto,CA",
-      "city": "Palo Alto",
-      "state": "CA",
-      "lat": 37.4419,
-      "lon": -122.143,
-      "deal_count": 9,
-      "weighted_score": 43.06,
-      "latest_at": "2026-12-24T01:08:31.000Z",
-      "amount_usd_m_total": 5029,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 8
-        },
-        {
-          "name": "Other",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Sapphire Ventures",
-          "count": 4
-        },
-        {
-          "name": "Accel",
-          "count": 3
-        },
-        {
-          "name": "DCVC",
-          "count": 1
         }
       ]
     },
@@ -1297,14 +1240,14 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 7,
-      "weighted_score": 37.2,
-      "latest_at": "2026-12-19T08:30:00.000Z",
-      "amount_usd_m_total": 90520,
+      "deal_count": 6,
+      "weighted_score": 31.21,
+      "latest_at": "2026-12-21T17:53:40.000Z",
+      "amount_usd_m_total": 89000,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 5
+          "count": 4
         },
         {
           "name": "Other",
@@ -1313,16 +1256,51 @@
       ],
       "top_vcs": [
         {
-          "name": "Lerer Hippeau",
-          "count": 2
-        },
-        {
           "name": "Coatue",
           "count": 2
         },
         {
-          "name": "Lux Capital",
-          "count": 2
+          "name": "Union Square Ventures",
+          "count": 1
+        },
+        {
+          "name": "Lerer Hippeau",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "Palo Alto,CA",
+      "city": "Palo Alto",
+      "state": "CA",
+      "lat": 37.4419,
+      "lon": -122.143,
+      "deal_count": 6,
+      "weighted_score": 21.79,
+      "latest_at": "2026-12-24T01:08:31.000Z",
+      "amount_usd_m_total": 659,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 5
+        },
+        {
+          "name": "Other",
+          "count": 1
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Accel",
+          "count": 3
+        },
+        {
+          "name": "Ribbit Capital",
+          "count": 1
+        },
+        {
+          "name": "DCVC",
+          "count": 1
         }
       ]
     },
@@ -1358,6 +1336,33 @@
       ]
     },
     {
+      "key": "Cambridge,MA",
+      "city": "Cambridge",
+      "state": "MA",
+      "lat": 42.3736,
+      "lon": -71.1097,
+      "deal_count": 2,
+      "weighted_score": 7.83,
+      "latest_at": "2026-12-17T08:00:00.000Z",
+      "amount_usd_m_total": 285,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 2
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "F-Prime Capital",
+          "count": 1
+        },
+        {
+          "name": "General Catalyst",
+          "count": 1
+        }
+      ]
+    },
+    {
       "key": "Santa Clara,CA",
       "city": "Santa Clara",
       "state": "CA",
@@ -1385,47 +1390,28 @@
       ]
     },
     {
-      "key": "Santa Monica,CA",
-      "city": "Santa Monica",
-      "state": "CA",
-      "lat": 34.0195,
-      "lon": -118.4912,
-      "deal_count": 1,
-      "weighted_score": 5.84,
-      "latest_at": "2026-12-15T18:19:38.000Z",
-      "amount_usd_m_total": 75,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Upfront Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Cambridge,MA",
-      "city": "Cambridge",
+      "key": "Boston,MA",
+      "city": "Boston",
       "state": "MA",
-      "lat": 42.3736,
-      "lon": -71.1097,
-      "deal_count": 1,
-      "weighted_score": 5.72,
-      "latest_at": "2026-12-17T08:00:00.000Z",
-      "amount_usd_m_total": 285,
+      "lat": 42.3601,
+      "lon": -71.0589,
+      "deal_count": 2,
+      "weighted_score": 6.49,
+      "latest_at": "2026-12-09T16:39:49.000Z",
+      "amount_usd_m_total": 100,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 1
+          "count": 2
         }
       ],
       "top_vcs": [
         {
-          "name": "F-Prime Capital",
+          "name": "OpenView",
+          "count": 1
+        },
+        {
+          "name": "Bain Capital Ventures",
           "count": 1
         }
       ]
@@ -1477,52 +1463,6 @@
       ]
     },
     {
-      "key": "Boston,MA",
-      "city": "Boston",
-      "state": "MA",
-      "lat": 42.3601,
-      "lon": -71.0589,
-      "deal_count": 1,
-      "weighted_score": 3.81,
-      "latest_at": "2026-12-07T08:00:00.000Z",
-      "amount_usd_m_total": 100,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Bain Capital Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "San Diego,CA",
-      "city": "San Diego",
-      "state": "CA",
-      "lat": 32.7157,
-      "lon": -117.1611,
-      "deal_count": 1,
-      "weighted_score": 3.79,
-      "latest_at": "2026-12-02T08:00:00.000Z",
-      "amount_usd_m_total": 93.5,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Qualcomm Ventures",
-          "count": 1
-        }
-      ]
-    },
-    {
       "key": "Foster City,CA",
       "city": "Foster City",
       "state": "CA",
@@ -1541,29 +1481,6 @@
       "top_vcs": [
         {
           "name": "Scale Venture Partners",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Detroit,MI",
-      "city": "Detroit",
-      "state": "MI",
-      "lat": 42.3314,
-      "lon": -83.0458,
-      "deal_count": 1,
-      "weighted_score": 2.68,
-      "latest_at": "2026-12-09T08:00:00.000Z",
-      "amount_usd_m_total": 0,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "OpenView",
           "count": 1
         }
       ]
