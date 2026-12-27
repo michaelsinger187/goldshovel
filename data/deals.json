@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:03:52.400Z",
+  "generated_at": "2026-12-27T22:09:22.887Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -7,20 +7,15 @@
     "concurrency": 8
   },
   "meta": {
-    "requests_succeeded": 99,
-    "requests_failed": 1,
-    "scraped_deals": 59,
-    "total_deals": 59,
+    "requests_succeeded": 100,
+    "requests_failed": 0,
+    "scraped_deals": 62,
+    "total_deals": 62,
     "demo_mode": false,
-    "deals_with_coordinates": 59,
-    "runtime_ms": 4409,
+    "deals_with_coordinates": 62,
+    "runtime_ms": 4561,
     "note": "",
-    "error_sample": [
-      {
-        "vc": "boldstart",
-        "error": "HTTP 429"
-      }
-    ]
+    "error_sample": []
   },
   "deals": [
     {
@@ -134,14 +129,36 @@
       }
     },
     {
-      "id": "deal_914392738",
+      "id": "deal_287679818",
+      "vc_id": "initialized",
+      "vc_name": "Initialized Capital",
+      "company": "TYLsemi to support AI chiplet ecosystem.",
+      "title": "MediaTek invests in TYLsemi to support AI chiplet ecosystem - electronics.economictimes.indiatimes.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENQZ3g5c2pTUHg1SlFCTmZvbkp0Mzd6aGZUNkRTNmpfOWZOSmUtRVdCQTJJUmk0R3pWUk15cGJQTDJYekwyZmswNDdCWFlKcTVIenQ0MWVhOEpWRng5bzNoQ3BSaDVZYmVOU1NnLXBEaldfVUJRS1R1STBHZkM4d3FHMG9oT05TSVpqdl8xd3Y0MklDN3lTbTFicTM3c2kyUU9pTkRvUHMyTkNCQktISmJ3YUpZU2VRclhQVFNBWDBLbDNlczJnVklleFV1WlpxajdTQ0Z3ONIB3AFBVV95cUxOY3hDdWxaX1BJOEhObjBLQXUzWEJYQnJyRHkzc0hvMDNIRkJEYjgtclVVSENiWktvTDVLVWNpM3NYYmE3Vl9SdGNkRjhQbVI4bHN3ZTdaZEQ4SFFqdjdfR3BObEN6eDZfQnFLNFlaUi1DcDVHWDlWWHZrVlhURVlyTGlnT2JkOHl5aUxQbGpXYlNPajVvZ1VCWnNmMUpjTG0tU3NUU1YzcnU0cTg0WlJsay1taXZPQS1kT2RQaFhyLXZlVDdZa3A0UnhzTjRmNFVtc1VVNFE1YXJxS0xj?oc=5",
+      "source_name": "electronics.economictimes.indiatimes.com",
+      "published_at": "2026-12-19T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": null,
+      "confidence": 0.61,
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_126639360",
       "vc_id": "root",
       "vc_name": "Root Ventures",
       "company": "Former SpaceX welder",
       "title": "Former SpaceX welder raises $4.5M to automate fluid line manufacturing for rockets, reactors and data centers - GeekWire",
       "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTzdSaXFPX1JhU1BCTE9ETF8tNjh1R09MSnJHQmVKMGhhdVptQ1pNbnNQMWFhbXBydlpHc3ppY0k2OHF2MUwtYkZpUkxJalFTTUQtSnA4MWc5LTU3eTYtb1c1aVFuUHJGWXlKTVluTHBWTHhsR3U1SEFnemR6a1JSUjRwMVY1Tk41dlV0cDN2aEF6Q241SGFYSVpJVmtibUhiWkV3N3prYWdVcEtWRnJsazZiTUJyWVp1ZDJmMExNQkZja3pvMnAyeVdrbzZtaVZRQXNHcg?oc=5",
       "source_name": "GeekWire",
-      "published_at": "2026-12-18T15:39:19.000Z",
+      "published_at": "2026-12-18T08:00:00.000Z",
       "stage": "Unspecified",
       "sector": "AI & ML",
       "amount_usd_m": 4.5,
@@ -332,6 +349,50 @@
       }
     },
     {
+      "id": "deal_1870603857",
+      "vc_id": "lux",
+      "vc_name": "Lux Capital",
+      "company": "Physical Intelligence",
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says - Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5",
+      "source_name": "Reuters",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 1500,
+      "confidence": 0.81,
+      "location": {
+        "city": "New York",
+        "state": "NY",
+        "lat": 40.7128,
+        "lon": -74.006,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_1733527690",
+      "vc_id": "menlo-ventures",
+      "vc_name": "Menlo Ventures",
+      "company": "All Purpose",
+      "title": "All Purpose raises $180 million to build teams of AI agents - MLQ.ai",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3FnbGdkWEpSa2pqbllhNTVvQnhGX2ZTaUluSDFvNkljeTZVTGl2ZVlSNTZEbF9BSHl3MEFrZlpPUlo2MGVHTHY4dzJHYnhXRGpGcldLcUFPZ0ptRTMzMW1Vb1A5NGUzZ29fV3JxT1hNXy1kd2pTR3dYMXdoWHZzNWZxRVNtZw?oc=5",
+      "source_name": "MLQ.ai",
+      "published_at": "2026-12-15T13:59:05.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 180,
+      "confidence": 0.81,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_13728973",
       "vc_id": "first-round",
       "vc_name": "First Round Capital",
@@ -481,28 +542,6 @@
         "state": "NY",
         "lat": 40.7128,
         "lon": -74.006,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1181940017",
-      "vc_id": "initialized",
-      "vc_name": "Initialized Capital",
-      "company": "Unknown",
-      "title": "World Mechanics Launches With $30M Pre-Seed to Open the Black Box of Physical AI - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lcXNTalRBQjhpRjM3SkZkVE9UNFBVTlNPVEp4azVjZ1I2Si1Nem04NEJkOXBOM1VXTGhRTzdDWW95LTNUVTE3M19PVjE1U2JUQWlB?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "stage": "Pre-Seed",
-      "sector": "AI & ML",
-      "amount_usd_m": 30,
-      "confidence": 0.86,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -745,6 +784,28 @@
         "state": "CA",
         "lat": 37.7749,
         "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_772818693",
+      "vc_id": "gv",
+      "vc_name": "GV",
+      "company": "Unknown",
+      "title": "Bites, Founded by Grubhub's Former CEO and Instacart Alums, Reaches 130,000 Restaurants Nationwide and Secures New Funding Led by GV - PR Newswire",
+      "source_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbDFOZ1NUZF9uUy1lUWU3Mm9faVhqczZZZkpwaDBZQWhZTGJ3NThOcVktdkp6Mnhqc3ZWWEZTN2Rkd2xLZUVCTFhTTFVpVTdFNTkwenQyZm5KQ3lSOWEwNTRyWUY5bEhNV29FVDB2Zlh0WXF3MG53UE9zVHlZYndsSU4yUThHbndkM3BfOVRhdm81YWVxSW1iR3VnamRxSFBjdXBwVHlZMmpfQUY3NURQRUZqaXN3UU9wXzBIZFNmdU5MU1JtWWtkQ0ktbG4yUTZoQkhOem9DVWpLX0d6eUtZSk9OdjJfSFp4OUVTMm5VRGFpQTU5TUh0aFRqdGlPZDNId0h5azRJd2Noc01vMmJqZVJyVQ?oc=5",
+      "source_name": "PR Newswire",
+      "published_at": "2026-12-08T14:49:00.000Z",
+      "stage": "Unspecified",
+      "sector": "Other",
+      "amount_usd_m": null,
+      "confidence": 0.41,
+      "location": {
+        "city": "Mountain View",
+        "state": "CA",
+        "lat": 37.3861,
+        "lon": -122.0839,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -1329,14 +1390,14 @@
       "state": "CA",
       "lat": 37.453,
       "lon": -122.1817,
-      "deal_count": 15,
-      "weighted_score": 67.05,
+      "deal_count": 16,
+      "weighted_score": 71.12,
       "latest_at": "2026-12-23T23:30:45.000Z",
-      "amount_usd_m_total": 20448,
+      "amount_usd_m_total": 20628,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 13
+          "count": 14
         },
         {
           "name": "Other",
@@ -1349,11 +1410,11 @@
           "count": 4
         },
         {
-          "name": "TCV",
+          "name": "Menlo Ventures",
           "count": 2
         },
         {
-          "name": "Felicis",
+          "name": "TCV",
           "count": 2
         }
       ]
@@ -1364,14 +1425,14 @@
       "state": "NY",
       "lat": 40.7128,
       "lon": -74.006,
-      "deal_count": 8,
-      "weighted_score": 42.84,
+      "deal_count": 9,
+      "weighted_score": 47.83,
       "latest_at": "2026-12-21T17:53:40.000Z",
-      "amount_usd_m_total": 92960,
+      "amount_usd_m_total": 94460,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Other",
@@ -1385,46 +1446,11 @@
         },
         {
           "name": "Lux Capital",
-          "count": 2
+          "count": 3
         },
         {
           "name": "Union Square Ventures",
           "count": 1
-        }
-      ]
-    },
-    {
-      "key": "San Francisco,CA",
-      "city": "San Francisco",
-      "state": "CA",
-      "lat": 37.7749,
-      "lon": -122.4194,
-      "deal_count": 13,
-      "weighted_score": 42.55,
-      "latest_at": "2026-12-18T15:39:19.000Z",
-      "amount_usd_m_total": 514.5,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 11
-        },
-        {
-          "name": "Other",
-          "count": 2
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Root Ventures",
-          "count": 2
-        },
-        {
-          "name": "Human Capital",
-          "count": 2
-        },
-        {
-          "name": "Prelude Ventures",
-          "count": 2
         }
       ]
     },
@@ -1464,13 +1490,48 @@
       ]
     },
     {
+      "key": "San Francisco,CA",
+      "city": "San Francisco",
+      "state": "CA",
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "deal_count": 13,
+      "weighted_score": 41.41,
+      "latest_at": "2026-12-19T08:00:00.000Z",
+      "amount_usd_m_total": 484.5,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 11
+        },
+        {
+          "name": "Other",
+          "count": 2
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Root Ventures",
+          "count": 2
+        },
+        {
+          "name": "Human Capital",
+          "count": 2
+        },
+        {
+          "name": "Prelude Ventures",
+          "count": 2
+        }
+      ]
+    },
+    {
       "key": "Mountain View,CA",
       "city": "Mountain View",
       "state": "CA",
       "lat": 37.3861,
       "lon": -122.0839,
-      "deal_count": 4,
-      "weighted_score": 12.91,
+      "deal_count": 5,
+      "weighted_score": 14.92,
       "latest_at": "2026-12-18T08:00:00.000Z",
       "amount_usd_m_total": 236.5,
       "top_sectors": [
@@ -1480,7 +1541,7 @@
         },
         {
           "name": "Other",
-          "count": 1
+          "count": 2
         }
       ],
       "top_vcs": [
@@ -1490,6 +1551,10 @@
         },
         {
           "name": "CapitalG",
+          "count": 1
+        },
+        {
+          "name": "GV",
           "count": 1
         }
       ]
