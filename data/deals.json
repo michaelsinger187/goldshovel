@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:23:17.069Z",
+  "generated_at": "2026-12-31T23:29:32.597Z",
   "lookback_days": 30,
   "configuration": {
     "vc_count": 100,
@@ -9,15 +9,37 @@
   "meta": {
     "requests_succeeded": 100,
     "requests_failed": 0,
-    "scraped_deals": 65,
-    "total_deals": 65,
+    "scraped_deals": 61,
+    "total_deals": 61,
     "demo_mode": false,
-    "deals_with_coordinates": 65,
-    "runtime_ms": 4632,
+    "deals_with_coordinates": 61,
+    "runtime_ms": 4089,
     "note": "",
     "error_sample": []
   },
   "deals": [
+    {
+      "id": "deal_1044668240",
+      "vc_id": "menlo-ventures",
+      "vc_name": "Menlo Ventures",
+      "company": "Unknown",
+      "title": "4 social startup trends raking in billions in investments — and the biggest challenges they face - Business Insider",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORzlVMHloWF9IOWx6SDVZM2xZMk5nVV9EVHhxWG5pWDZwaWVlZnpHM0ZMM1B6U2ZfdWJlSVVUSTlNUGRwNnBEYmRMdXRsMmJHcDBCUEZGc0xiSnA1STI4c3ZTa3hxb2syUmdzT2Fkb2NBVkJpam1uemdadTFnaWFEX3RSRTB4Z3NJQWtvVzA3d3F2b0hSMmwzUm5aSnA1NWRSWkk0RFJZQm5yMjlLQjVxMEk2S0trY0tzanc?oc=5",
+      "source_name": "Business Insider",
+      "published_at": "2026-12-31T10:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "Other",
+      "amount_usd_m": null,
+      "confidence": 0.41,
+      "location": {
+        "city": "Menlo Park",
+        "state": "CA",
+        "lat": 37.453,
+        "lon": -122.1817,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
     {
       "id": "deal_695196367",
       "vc_id": "bond",
@@ -217,28 +239,6 @@
       }
     },
     {
-      "id": "deal_508305859",
-      "vc_id": "accel",
-      "vc_name": "Accel",
-      "company": "Bounce",
-      "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round - Entrackr",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGJlNWlobXg3cUVBLUcwb2M4TG43amdNWjNYcGxoTzdsTlI1cE1ZSTFwNl9YbXp0S0ZseXdFYlVOcVRycmUxdTRiOTNyV1VOcjB0c2NnSzgycFg1WTdXdm9rajl0bHF4WWxNYXp3RnV5WWhFamRrcUI5eFM3bDkxTTIwQmJQLXBFS0tLeU5BdXBkTDhnek44d2lCN0xCSTjSAZ8BQVVfeXFMT3BiZTVpaG14N3FFQS1HMG9jOExuN2pnTVozWHBsaE83bE5SNXBNWUkxcDZfWG16dEtGbHl3RWJVTnFUcnJlMXU0YjkzcldVTnIwdHNjZ0s4MnBYNVk3V3Zva2o5dGxxeFlsTWF6d0Z1eVloRWpka3FCOXhTN2w5MU0yMEJiUC1wRUtLS3lOQXVwZEw4Z3pOOHdpQjdMQkk4?oc=5",
-      "source_name": "Entrackr",
-      "published_at": "2026-12-23T12:33:24.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 27,
-      "confidence": 0.81,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1409607233",
       "vc_id": "lerer-hippeau",
       "vc_name": "Lerer Hippeau",
@@ -349,6 +349,28 @@
       }
     },
     {
+      "id": "deal_1832934643",
+      "vc_id": "human-capital",
+      "vc_name": "Human Capital",
+      "company": "AI Recruiting Startup Kello",
+      "title": "AI Recruiting Startup Kello Raises $3.71 Million Seed Round - HRTech Series",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUluRzJRbktldl82UUR5WFh4RkpPdFRfWjlLRlRFUG8zcGEzS01IWlVSNlZNcmtYRWNPOEpfOXJsTzY4WW5BcHlZdXpHZDlZWmVyS2VnR08yTUw3YTJPb1YzeHFZNllxVmFENi00V0w1Nk9FSDRLdk5qajNWMlVNX3c5cDl4OXBpc093aU1UN0EtbTFsd3JOZDdBSWVRSmd3VENsS0J4Q2g2dDBIUGM3Qw?oc=5",
+      "source_name": "HRTech Series",
+      "published_at": "2026-12-17T13:07:32.000Z",
+      "stage": "Seed",
+      "sector": "AI & ML",
+      "amount_usd_m": 3.71,
+      "confidence": 0.96,
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_2139624947",
       "vc_id": "root",
       "vc_name": "Root Ventures",
@@ -410,6 +432,28 @@
         "state": "CA",
         "lat": 37.7749,
         "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
+      "id": "deal_134238017",
+      "vc_id": "accel",
+      "vc_name": "Accel",
+      "company": "Physical AI Data Startup Aktoria",
+      "title": "Physical AI Data Startup Aktoria Raises $6M Seed Led by Accel - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5",
+      "source_name": "Wowtale",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 6,
+      "confidence": 0.81,
+      "location": {
+        "city": "Palo Alto",
+        "state": "CA",
+        "lat": 37.4419,
+        "lon": -122.143,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -503,6 +547,28 @@
       }
     },
     {
+      "id": "deal_1829992225",
+      "vc_id": "initialized",
+      "vc_name": "Initialized Capital",
+      "company": "Y Combinator-Backed Kara",
+      "title": "Y Combinator-Backed Kara Raises $8.2 Million to Develop Diamond-Based Semiconductor Technologies - Indian Startup Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWhyallhek9LeHlya1ZZREF2M2xYSTVmYjJWSFc1TkwyUnZMR21wNDl6Q3ZRaUxwcS13Z0ZGaTlzOG5VcTNDaDhOSnVKai11bVJFTC0xRHBWcjJxNGwtcTlCNmxVdE1RM3pFVzVqNnBNLWZrVHdXNTB3aXNvTHc2b1JMd1U1VTBabE44WkJHeWFfOHZUdEJaYi1ya3JtLTFucUR4aHFYdXRna2NWZFlEenlPNmM1aTJWMnNaQzBDXzM5NHk2aFd5TmZPRzdwSGZOdnc?oc=5",
+      "source_name": "Indian Startup Times",
+      "published_at": "2026-12-15T14:34:21.000Z",
+      "stage": "Unspecified",
+      "sector": "AI & ML",
+      "amount_usd_m": 8.2,
+      "confidence": 0.81,
+      "location": {
+        "city": "San Francisco",
+        "state": "CA",
+        "lat": 37.7749,
+        "lon": -122.4194,
+        "method": "vc_hq_fallback",
+        "confidence": 0.56
+      }
+    },
+    {
       "id": "deal_1933625911",
       "vc_id": "prelude",
       "vc_name": "Prelude Ventures",
@@ -569,50 +635,6 @@
       }
     },
     {
-      "id": "deal_1479106099",
-      "vc_id": "dcvc",
-      "vc_name": "DCVC",
-      "company": "Neutral-Atom Quantum Computer Maker Atom Computing",
-      "title": "Neutral-Atom Quantum Computer Maker Atom Computing Raises $355M Series D - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80M2tkSWs3Rjl5Q3ZFMjRDRzlDclFZdGs1ZDVtTFhXamkzbXpQNkl1ODlSeVVBVGdRLTN3MVI4dUlQM0xtZF8zTUdtX1hnZGJLa0JF?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-12T08:00:00.000Z",
-      "stage": "Series D+",
-      "sector": "AI & ML",
-      "amount_usd_m": 355,
-      "confidence": 0.96,
-      "location": {
-        "city": "Palo Alto",
-        "state": "CA",
-        "lat": 37.4419,
-        "lon": -122.143,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1239042105",
-      "vc_id": "b-capital",
-      "vc_name": "B Capital Group",
-      "company": "Karman Industries",
-      "title": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-12T08:00:00.000Z",
-      "stage": "Series B",
-      "sector": "AI & ML",
-      "amount_usd_m": 320,
-      "confidence": 0.96,
-      "location": {
-        "city": "Los Angeles",
-        "state": "CA",
-        "lat": 34.0522,
-        "lon": -118.2437,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_1654743245",
       "vc_id": "sapphire",
       "vc_name": "Sapphire Ventures",
@@ -652,28 +674,6 @@
         "state": "CA",
         "lat": 37.4852,
         "lon": -122.2364,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_940864062",
-      "vc_id": "kleiner-perkins",
-      "vc_name": "Kleiner Perkins",
-      "company": "Finance AI Platform Rogo",
-      "title": "Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation - Wowtale",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRi1CUHRYUnpBRDdMX0cyU3MtMUNNSU9ISVEtejBxTDZTSXN4Q1RTc29nb1doa0xDeTdnaWFCMHVWM3Vxa2x5dHNLZl80amxTcXpF?oc=5",
-      "source_name": "Wowtale",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "stage": "Series D+",
-      "sector": "AI & ML",
-      "amount_usd_m": 400,
-      "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
@@ -801,28 +801,6 @@
       "sector": "AI & ML",
       "amount_usd_m": 126,
       "confidence": 0.96,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_1613334197",
-      "vc_id": "kleiner-perkins",
-      "vc_name": "Kleiner Perkins",
-      "company": "Unknown",
-      "title": "The venture boom has a barbell: Kleiner Perkins says 70% of the money goes to a handful of AI giants while seed is ‘actually not that crazy’ - Fortune",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjdCN29FekN1SExMWGJhR2V6MmxlaG5DVDNfVmtOTk9hVkVOcEJVT2NKaEZOZXpSU012VzQtYThIWG5UMVRsbjRqOGJub3JFcy1rSjlSS0hERVVpRll5Tnl2WGgwelZURzNKdWdfTFM3NWNWa1o3dkJLaF9nOUxGRlhaWVlIczgtUmNPMlEwb2NKS2VfNm1XUlJocmNaTkNGNzg3TW1ab1daODVTallfQzB3?oc=5",
-      "source_name": "Fortune",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": null,
-      "confidence": 0.51,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -965,28 +943,6 @@
       }
     },
     {
-      "id": "deal_2037738635",
-      "vc_id": "norwest",
-      "vc_name": "Norwest Venture Partners",
-      "company": "Unknown",
-      "title": "Norwest Venture Partners - Fibe IPO: Chiratae Ventures, Piramal Finance among investors eyeing big returns - The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVjhpdHNpQ1p2SFNxTG9ucHlaOG1kWDAydzJBZGpCR2JLZWU5dk1IR18xXzJ0Ti1LUVY5NzEtYnB6UkdMWnNxMHFvYklHUzBtRldtQkJfUGNUZlBGblZEblRsXzMzTm13S1p6VGZfdTd5T1gzeWNpZVRmUVZacmhNdUFZVjY3LURiVUVlZ2tWcVVqNHdyZ3F5SzlndUc2NW50UDlGNWZYN2RjQXlqNGxnQjIwRXJVTkZub3duLUxuUC1TMGl6c3hTNnFGNnRkdk5zODI0UUhWVVdieGFzMHZCMTZmQUw5M2UydHpmN3Fta1JINFJpSE9acHRKakJiZGFGdFE?oc=5",
-      "source_name": "The Economic Times",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.41,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
       "id": "deal_811603860",
       "vc_id": "voyager",
       "vc_name": "Voyager Capital",
@@ -1043,28 +999,6 @@
       "sector": "Other",
       "amount_usd_m": 10000,
       "confidence": 0.86,
-      "location": {
-        "city": "Menlo Park",
-        "state": "CA",
-        "lat": 37.453,
-        "lon": -122.1817,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
-    },
-    {
-      "id": "deal_2036207071",
-      "vc_id": "nea",
-      "vc_name": "New Enterprise Associates",
-      "company": "AI data startup Datology",
-      "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-      "source_name": "Reuters",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "stage": "Unspecified",
-      "sector": "AI & ML",
-      "amount_usd_m": 100,
-      "confidence": 0.81,
       "location": {
         "city": "Menlo Park",
         "state": "CA",
@@ -1425,41 +1359,19 @@
         "method": "vc_hq_fallback",
         "confidence": 0.56
       }
-    },
-    {
-      "id": "deal_521570189",
-      "vc_id": "human-capital",
-      "vc_name": "Human Capital",
-      "company": "Properly's Series A financing.",
-      "title": "Japan's Recruit invests in Properly's Series A financing - PEI Private Equity",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0Jmazk1aW5obkFMTGh2Y19WWnhQbHJxZ2RXOF9LUHREMjIzLVI0SHlmTVh4QlJaR216cjJ4c3ZGVUthUGVQdlBZNjBldUFzNGtadHVEWUZ1c1ZRaU9BOTNfMlV2Rkx2VzBnb1R2aFdGanRCcFhfVTE2UnlfOHphOUtRU09fb2doSGZhbGNsNkk4VFFrb3BkbVBjZGk4alE?oc=5",
-      "source_name": "PEI Private Equity",
-      "published_at": "2026-12-01T20:12:52.000Z",
-      "stage": "Series A",
-      "sector": "Other",
-      "amount_usd_m": null,
-      "confidence": 0.66,
-      "location": {
-        "city": "San Francisco",
-        "state": "CA",
-        "lat": 37.7749,
-        "lon": -122.4194,
-        "method": "vc_hq_fallback",
-        "confidence": 0.56
-      }
     }
   ],
   "bubbles": [
     {
-      "key": "Menlo Park,CA",
-      "city": "Menlo Park",
+      "key": "San Francisco,CA",
+      "city": "San Francisco",
       "state": "CA",
-      "lat": 37.453,
-      "lon": -122.1817,
-      "deal_count": 16,
-      "weighted_score": 64.07,
-      "latest_at": "2026-12-28T08:00:00.000Z",
-      "amount_usd_m_total": 17344,
+      "lat": 37.7749,
+      "lon": -122.4194,
+      "deal_count": 18,
+      "weighted_score": 53.05,
+      "latest_at": "2026-12-31T06:50:00.000Z",
+      "amount_usd_m_total": 345.95,
       "top_sectors": [
         {
           "name": "AI & ML",
@@ -1467,42 +1379,7 @@
         },
         {
           "name": "Other",
-          "count": 3
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "Altimeter Capital",
-          "count": 3
-        },
-        {
-          "name": "Felicis",
-          "count": 2
-        },
-        {
-          "name": "Kleiner Perkins",
-          "count": 2
-        }
-      ]
-    },
-    {
-      "key": "San Francisco,CA",
-      "city": "San Francisco",
-      "state": "CA",
-      "lat": 37.7749,
-      "lon": -122.4194,
-      "deal_count": 17,
-      "weighted_score": 50.3,
-      "latest_at": "2026-12-31T06:50:00.000Z",
-      "amount_usd_m_total": 334.04,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 11
-        },
-        {
-          "name": "Other",
-          "count": 6
+          "count": 5
         }
       ],
       "top_vcs": [
@@ -1521,19 +1398,54 @@
       ]
     },
     {
+      "key": "Menlo Park,CA",
+      "city": "Menlo Park",
+      "state": "CA",
+      "lat": 37.453,
+      "lon": -122.1817,
+      "deal_count": 13,
+      "weighted_score": 51.79,
+      "latest_at": "2026-12-31T10:00:00.000Z",
+      "amount_usd_m_total": 16844,
+      "top_sectors": [
+        {
+          "name": "AI & ML",
+          "count": 10
+        },
+        {
+          "name": "Other",
+          "count": 3
+        }
+      ],
+      "top_vcs": [
+        {
+          "name": "Altimeter Capital",
+          "count": 3
+        },
+        {
+          "name": "Menlo Ventures",
+          "count": 2
+        },
+        {
+          "name": "Felicis",
+          "count": 2
+        }
+      ]
+    },
+    {
       "key": "Palo Alto,CA",
       "city": "Palo Alto",
       "state": "CA",
       "lat": 37.4419,
       "lon": -122.143,
-      "deal_count": 8,
-      "weighted_score": 42.39,
+      "deal_count": 7,
+      "weighted_score": 35.48,
       "latest_at": "2026-12-28T07:20:08.000Z",
-      "amount_usd_m_total": 4987,
+      "amount_usd_m_total": 4611,
       "top_sectors": [
         {
           "name": "AI & ML",
-          "count": 8
+          "count": 7
         }
       ],
       "top_vcs": [
@@ -1713,29 +1625,6 @@
         },
         {
           "name": "General Catalyst",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "key": "Los Angeles,CA",
-      "city": "Los Angeles",
-      "state": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "deal_count": 1,
-      "weighted_score": 5.47,
-      "latest_at": "2026-12-12T08:00:00.000Z",
-      "amount_usd_m_total": 320,
-      "top_sectors": [
-        {
-          "name": "AI & ML",
-          "count": 1
-        }
-      ],
-      "top_vcs": [
-        {
-          "name": "B Capital Group",
           "count": 1
         }
       ]
